@@ -56,6 +56,7 @@ Unterweisen und unterschreiben lassen läuft in der App. Im Dexware-Dashboard am
 
 ## Ratgeber
 
+- [Arbeitsschutz-Check: Welche Pflichten hat mein Betrieb?](https://schutzdex.dexware.app/ratgeber-arbeitsschutz-check.html): Kostenloser Arbeitsschutz-Check für Kleinbetriebe: 5 Fragen, danach Ihre Pflichtenliste — Gefährdungsbeurteilung, Unterweisung, Ersthelfer, Prüfungen.
 - [Digitale Unterweisung: Unterschrift & Nachweis](https://schutzdex.dexware.app/ratgeber-digitale-unterweisung.html): Unterweisung per App oder online: was ArbSchG, DGUV Vorschrift 1, DGUV Regel 100-001 und § 14 ASchG zu Unterschrift, Nachweis und Wiederholung sagen.
 - [Fahrerunterweisung: Pflicht, Themen, Nachweis](https://schutzdex.dexware.app/ratgeber-fahrerunterweisung.html): Müssen Fahrer von Firmenwagen jährlich unterwiesen werden? Pflicht nach DGUV V1 und V70, 10 Themen für die Fahrerunterweisung und was in den Nachweis gehört.
 - [Gefährdungsbeurteilung Friseur: Muster & Hautschutz](https://schutzdex.dexware.app/ratgeber-gefaehrdungsbeurteilung-friseur.html): Gefährdungsbeurteilung für den Friseursalon: Hautschutz und Feuchtarbeit, Färbe- und Blondiermittel, Schnitt, Stehen, Elektrogeräte — Muster mit Maßnahmen.
