@@ -7,7 +7,7 @@ Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Anga
 ## Was SchutzDex macht
 
 - KI-Unterweisung: Branchen- und tätigkeitsgenau erstellt statt generischer Vorlage. Der Verständnis-Check mit interaktiven Fragen belegt, dass die Inhalte angekommen sind.
-- Gefährdungsbeurteilung: Mit Pro, inklusive Selbsterklärung für Berufsgenossenschaft, Arbeitsinspektorat oder Suva. Die Übersicht zeigt sofort, wer fällig ist und wer bestanden hat.
+- Gefährdungsbeurteilung: Mit Pro: KI-Entwurf zum Prüfen und Anpassen, dazu die Bestätigung der Gefährdungsbeurteilung als PDF für deine Unterlagen. Die Übersicht zeigt sofort, wer fällig ist und wer bestanden hat.
 - Nachweis als PDF: Mit digitaler Unterschrift und Ergebnis. Mit Pro als PDF auf Knopfdruck, mit deinem Logo und deiner Akzentfarbe.
 
 ## Am PC im Dexware-Dashboard
@@ -22,12 +22,13 @@ Unterweisen und unterschreiben lassen läuft in der App. Im Dexware-Dashboard am
 ## Preise
 
 - Gratis (zum Ausprobieren): 1 Unterweisung; Bis 2 Mitarbeiter; Verständnis-Check; Unterschriebener Nachweis in der App
-- Pro: 14,99 € im Monat oder 119,99 € im Jahr. Enthält: Unbegrenzt Unterweisungen per KI; Unbegrenzt Mitarbeiter; Gefährdungsbeurteilung inkl. Selbsterklärung; PDF-Nachweise exportieren & teilen; Eigenes Logo & Akzentfarbe
+- Pro: 14,99 € im Monat oder 119,99 € im Jahr. Enthält: Unbegrenzt Unterweisungen per KI; Unbegrenzt Mitarbeiter; Gefährdungsbeurteilung mit Bestätigung als PDF; PDF-Nachweise exportieren & teilen; Eigenes Logo & Akzentfarbe
 - Dexware Suite (Prüf-Paket): alle 9 Prüf-Apps der Suite (GurtDex, ToreDex, GerüstDex, FeuerDex, LeiterDex, RegalDex, PrüfDex, SchutzDex, HebeDex) für 24,99 € im Monat oder 199,99 € im Jahr (entspricht 16,67 € im Monat), ab 3 Prüf-Apps günstiger als einzeln.
 - Preise inkl. MwSt., Abo jederzeit kündbar.
 
 ## Was SchutzDex nicht ist
 
+- Keine Behörden-App: SchutzDex ist ein privates Produkt von Dexware und steht in keiner Verbindung zu DGUV, Berufsgenossenschaften, AUVA, Arbeitsinspektion, SUVA oder Behörden.
 - Kein Ersatz für die Fachkraft für Arbeitssicherheit: Die KI liefert eine fachliche Grundlage, die du vor dem Einsatz prüfst. Die Verantwortung für Inhalt und Durchführung bleibt beim Arbeitgeber; SchutzDex unterstützt bei der Dokumentation und ersetzt keine fachliche Beurteilung.
 - Keine Rechtsberatung: Die Ratgeber von SchutzDex geben die Vorschriften allgemein verständlich wieder und ersetzen keine Rechtsberatung.
 - Eine iPhone-App im App Store gibt es noch nicht; am iPhone und iPad läuft SchutzDex im Browser (Unterweisungen durchführen — lesen, Verständnis-Check, Unterschrift am Handy). Erinnerungen sowie eigenes Logo und Akzentfarbe im PDF gibt es vorerst nur in der Android-App.
