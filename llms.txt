@@ -30,7 +30,7 @@ Unterweisen und unterschreiben lassen läuft in der App. Im Dexware-Dashboard am
 
 - Kein Ersatz für die Fachkraft für Arbeitssicherheit: Die KI liefert eine fachliche Grundlage, die du vor dem Einsatz prüfst. Die Verantwortung für Inhalt und Durchführung bleibt beim Arbeitgeber; SchutzDex unterstützt bei der Dokumentation und ersetzt keine fachliche Beurteilung.
 - Keine Rechtsberatung: Die Ratgeber von SchutzDex geben die Vorschriften allgemein verständlich wieder und ersetzen keine Rechtsberatung.
-- Eine iPhone-App im App Store gibt es noch nicht; am iPhone und iPad läuft SchutzDex im Browser (Unterweisungen durchführen — lesen, Verständnis-Check, Unterschrift am Handy). Unterweisungen mit KI erstellen, Gefährdungsbeurteilung und Nachweis-PDF gibt es vorerst nur in der Android-App.
+- Eine iPhone-App im App Store gibt es noch nicht; am iPhone und iPad läuft SchutzDex im Browser (Unterweisungen durchführen — lesen, Verständnis-Check, Unterschrift am Handy). Erinnerungen sowie eigenes Logo und Akzentfarbe im PDF gibt es vorerst nur in der Android-App.
 
 ## Kurz beantwortet
 
