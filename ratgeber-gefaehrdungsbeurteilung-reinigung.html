@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="de" class="dxu dxu-rat">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Gefährdungsbeurteilung Reinigung: Muster &amp; Pflichten | SchutzDex</title>
   <meta name="description" content="Gefährdungsbeurteilung für Reinigungskräfte und Gebäudereinigung: typische Gefährdungen, Maßnahmen als Muster-Tabelle, Hautschutz, Vorsorge, Unterweisung." />
   <meta name="robots" content="all" />
-  <meta name="theme-color" content="#0B1220" />
+  <meta name="theme-color" content="#090e1a" />
   <!-- seo:start -->
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
@@ -42,17 +42,17 @@
         radial-gradient(1100px 620px at 18% -120px, rgba(91,141,247,.20), transparent 65%),
         radial-gradient(900px 600px at 92% 4%, rgba(37,99,235,.14), transparent 62%),
         radial-gradient(800px 520px at 50% 115%, rgba(37,99,235,.10), transparent 60%),
-        var(--bg);
+        #0B1220;
       background-attachment: fixed;
-      color: var(--text);
+      color: #E7ECF3;
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
       line-height: 1.65; -webkit-font-smoothing: antialiased;
     }
     body::before {
       content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 0;
       background-image:
-        linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+        linear-gradient(rgba(18,22,30,0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(18,22,30,0.025) 1px, transparent 1px);
       background-size: 44px 44px;
       -webkit-mask-image: radial-gradient(900px 620px at 50% 0%, #000 25%, transparent 75%);
       mask-image: radial-gradient(900px 620px at 50% 0%, #000 25%, transparent 75%);
@@ -66,7 +66,7 @@
       position: sticky; top: 0; z-index: 50;
       background: rgba(11,18,32,.72);
       -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
-      border-bottom: 1px solid rgba(255,255,255,.06);
+      border-bottom: 1px solid rgba(51,51,51,0.06);
     }
     .sitehead .wrap { max-width: 960px; }
     header { padding: 16px 0; display: flex; align-items: center; gap: 12px; }
@@ -75,108 +75,96 @@
     .logo img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .brand { font-size: 19px; font-weight: 800; letter-spacing: -0.3px; }
     .nav-spacer { flex: 1; }
-    .nav a { color: var(--muted); font-size: 14px; margin-left: 20px; }
-    .nav a:hover { color: var(--text); text-decoration: none; }
-    .nav-cta { color: var(--blue2) !important; font-weight: 700; }
+    .nav a { color: #9AA7BD; font-size: 14px; margin-left: 20px; }
+    .nav a:hover { color: #E7ECF3; text-decoration: none; }
+    .nav-cta { color: #5B8DF7 !important; font-weight: 700; }
     @media (max-width: 640px) { .nav a:not(.nav-cta) { display: none; } }
 
     /* Article */
     article { padding: 48px 0 8px; }
-    .kicker { color: var(--blue2); font-size: 13px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; margin-bottom: 12px; }
+    .kicker { color: #5B8DF7; font-size: 13px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; margin-bottom: 12px; }
     h1 {
       font-size: clamp(28px, 4.8vw, 42px); font-weight: 850; letter-spacing: -1px; line-height: 1.14;
       margin-bottom: 18px;
     }
-    h1 .hl { background: linear-gradient(120deg, #9DC0FF, var(--blue2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .meta { color: var(--muted); font-size: 13.5px; margin-bottom: 8px; border-bottom: 1px solid var(--border); padding-bottom: 22px; }
+    h1 .hl { background: linear-gradient(120deg, #1c2b45, #5B8DF7); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .meta { color: #9AA7BD; font-size: 13.5px; margin-bottom: 8px; border-bottom: 1px solid #27334A; padding-bottom: 22px; }
     article h2 { font-size: clamp(21px, 3.4vw, 27px); font-weight: 850; letter-spacing: -0.6px; margin: 40px 0 12px; }
     article h3 { font-size: 18px; font-weight: 750; margin: 26px 0 8px; }
     article p { color: #D3DBE8; font-size: 16px; margin-bottom: 14px; }
     article ul, article ol { margin: 0 0 16px 0; padding-left: 4px; list-style: none; }
     article li { color: #D3DBE8; font-size: 15.5px; padding: 6px 0 6px 26px; position: relative; }
-    article ul li::before { content: "✓"; color: var(--green); position: absolute; left: 0; font-weight: 800; }
+    article ul li::before { content: "✓"; color: #86e9aa; position: absolute; left: 0; font-weight: 800; }
     article ol { counter-reset: step; }
     article ol li { counter-increment: step; }
-    article ol li::before { content: counter(step); color: var(--blue2); font-weight: 800; position: absolute; left: 0; font-size: 13.5px; top: 8px; }
-    article b, article strong { color: var(--text); font-weight: 700; }
-    .lead { font-size: 18px; color: var(--muted); margin: 22px 0 8px; }
+    article ol li::before { content: counter(step); color: #5B8DF7; font-weight: 800; position: absolute; left: 0; font-size: 13.5px; top: 8px; }
+    article b, article strong { color: #E7ECF3; font-weight: 700; }
+    .lead { font-size: 18px; color: #9AA7BD; margin: 22px 0 8px; }
 
     /* Callout */
     .callout {
       position: relative; overflow: hidden;
-      background: linear-gradient(180deg, var(--surface), var(--surface2));
-      border: 1px solid var(--border); border-radius: 18px; padding: 20px 22px; margin: 22px 0;
+      background: linear-gradient(180deg, #131C2E, #0F1726);
+      border: 1px solid #27334A; border-radius: 18px; padding: 20px 22px; margin: 22px 0;
     }
     .callout::before { content: ''; position: absolute; inset: 0;
-      background: radial-gradient(340px 160px at 100% 0%, var(--glow), transparent 70%); opacity: .9; }
+      background: radial-gradient(340px 160px at 100% 0%, rgba(37,99,235,.18), transparent 70%); opacity: .9; }
     .callout > * { position: relative; }
-    .callout .ch { font-weight: 750; font-size: 16px; margin-bottom: 6px; color: var(--text); }
-    .callout p { font-size: 14.5px; margin-bottom: 0; color: var(--muted); }
+    .callout .ch { font-weight: 750; font-size: 16px; margin-bottom: 6px; color: #E7ECF3; }
+    .callout p { font-size: 14.5px; margin-bottom: 0; color: #9AA7BD; }
 
     /* Table */
-    .tablewrap { overflow-x: auto; margin: 20px 0; border: 1px solid var(--border); border-radius: 18px; }
+    .tablewrap { overflow-x: auto; margin: 20px 0; border: 1px solid #27334A; border-radius: 18px; }
     table { width: 100%; border-collapse: collapse; min-width: 460px; }
-    th, td { text-align: left; padding: 13px 16px; font-size: 14.5px; border-bottom: 1px solid var(--border); }
-    th { background: rgba(37,99,235,.10); color: var(--text); font-weight: 750; font-size: 13px; letter-spacing: .3px; }
+    th, td { text-align: left; padding: 13px 16px; font-size: 14.5px; border-bottom: 1px solid #27334A; }
+    th { background: rgba(37,99,235,.10); color: #E7ECF3; font-weight: 750; font-size: 13px; letter-spacing: .3px; }
     td { color: #D3DBE8; }
     tr:last-child td { border-bottom: none; }
-    td b { color: var(--blue2); }
+    td b { color: #5B8DF7; }
 
     /* FAQ */
     .faq { margin-top: 8px; }
     .faq details {
-      background: linear-gradient(180deg, var(--surface), var(--surface2));
-      border: 1px solid var(--border); border-radius: 16px; padding: 4px 20px; margin-bottom: 12px;
+      background: linear-gradient(180deg, #131C2E, #0F1726);
+      border: 1px solid #27334A; border-radius: 16px; padding: 4px 20px; margin-bottom: 12px;
     }
     .faq summary { cursor: pointer; font-weight: 700; font-size: 16px; padding: 16px 0; list-style: none;
       display: flex; justify-content: space-between; align-items: center; gap: 16px; }
     .faq summary::-webkit-details-marker { display: none; }
-    .faq summary::after { content: "+"; color: var(--blue2); font-size: 22px; font-weight: 400; flex-shrink: 0; }
+    .faq summary::after { content: "+"; color: #5B8DF7; font-size: 22px; font-weight: 400; flex-shrink: 0; }
     .faq details[open] summary::after { content: "–"; }
-    .faq details p { color: var(--muted); font-size: 15px; padding: 0 0 18px; margin: 0; }
+    .faq details p { color: #9AA7BD; font-size: 15px; padding: 0 0 18px; margin: 0; }
 
     /* CTA band */
-    .band { background: linear-gradient(135deg, #1b2c55, #101a30); border: 1px solid rgba(91,141,247,.32);
+    .band { background: linear-gradient(135deg, #1b2c55, #101a30); border: 1px solid rgba(48,80,145,0.32);
       border-radius: 22px; padding: 40px 28px; text-align: center; box-shadow: 0 24px 60px rgba(0,0,0,.4); margin: 44px 0 8px; }
     .band h2 { margin: 0 0 8px; }
-    .band p { color: var(--muted); margin: 0 auto 22px; max-width: 520px; }
+    .band p { color: #9AA7BD; margin: 0 auto 22px; max-width: 520px; }
     .band .cta { display: inline-flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
     .btn { display: inline-block; font-size: 15.5px; font-weight: 650; padding: 14px 26px; border-radius: 12px;
       text-decoration: none; border: 1px solid transparent; color: #fff;
-      background: linear-gradient(135deg, var(--blue2), var(--blue));
+      background: linear-gradient(135deg, #5B8DF7, #2563EB);
       box-shadow: 0 10px 30px rgba(37,99,235,.35);
       transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease; }
     .btn:hover { transform: translateY(-2px); box-shadow: 0 14px 38px rgba(37,99,235,.45); text-decoration: none; }
-    .btn.ghost { background: rgba(255,255,255,.03); border-color: var(--border); color: var(--text); box-shadow: none; }
-    .btn.ghost:hover { border-color: var(--blue2); }
+    .btn.ghost { background: rgba(18,22,30,0.03); border-color: #27334A; color: #E7ECF3; box-shadow: none; }
+    .btn.ghost:hover { border-color: #305091; }
 
-    .disclaimer { color: var(--muted); font-size: 12.5px; margin: 28px 0 0; }
-    .backlink { display: inline-block; margin: 30px 0 0; color: var(--muted); font-size: 14px; }
+    .disclaimer { color: #9AA7BD; font-size: 12.5px; margin: 28px 0 0; }
+    .backlink { display: inline-block; margin: 30px 0 0; color: #9AA7BD; font-size: 14px; }
 
-    footer.legal { color: var(--muted); font-size: 12px; line-height: 1.7; border-top: 1px solid var(--border);
+    footer.legal { color: #9AA7BD; font-size: 12px; line-height: 1.7; border-top: 1px solid #27334A;
       padding: 28px 0 48px; margin-top: 40px; }
-    .legal a { color: var(--muted); }
+    .legal a { color: #9AA7BD; }
   </style>
+  <!-- dxu:start --><link rel="preload" href="/assets/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin /><link rel="stylesheet" href="/assets/seiten.css?v=2112a" /><script src="/assets/seiten.js?v=2112a" data-inhalt="Auf dieser Seite" defer></script><!-- dxu:ende -->
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Braucht jedes Objekt eine eigene Gefährdungsbeurteilung?","acceptedAnswer":{"@type":"Answer","text":"Nicht zwingend eine komplette. Bewährt hat sich eine Grundbeurteilung für die Tätigkeiten (Unterhaltsreinigung, Glasreinigung, Sanitär) und je Objekt eine kurze Ergänzung für Besonderheiten wie Höhen, Technikräume oder Labore. Gefahren, die vom Objekt ausgehen, stimmen Sie mit dem Auftraggeber ab (§ 8 ArbSchG)."}},{"@type":"Question","name":"Gilt die Pflicht auch für Minijobber in der Reinigung?","acceptedAnswer":{"@type":"Answer","text":"Ja. Die Pflicht nach §§ 5 und 6 ArbSchG gilt ab dem ersten Beschäftigten — auch für Minijobber, Aushilfen und Auszubildende. Für Kleinbetriebe gibt es keine Ausnahme von der Dokumentation."}},{"@type":"Question","name":"Wie oft müssen Reinigungskräfte unterwiesen werden?","acceptedAnswer":{"@type":"Answer","text":"Mindestens einmal jährlich (§ 4 DGUV Vorschrift 1) und vor Aufnahme der Tätigkeit (§ 12 ArbSchG); Jugendliche mindestens halbjährlich (§ 29 JArbSchG). Inhalt sind die Gefährdungen und Maßnahmen aus der Gefährdungsbeurteilung — sie ist die Vorlage für die Unterweisung."}},{"@type":"Question","name":"Was gehört in den Hautschutzplan?","acceptedAnswer":{"@type":"Answer","text":"Welche Hautschutz-, Hautreinigungs- und Hautpflegemittel wann verwendet werden — vor der Arbeit, nach dem Händewaschen und nach Arbeitsende — und welche Schutzhandschuhe für welche Tätigkeit vorgesehen sind. Er hängt gut sichtbar aus und ist Teil der Unterweisung."}}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SchutzDex","item":"https://schutzdex.dexware.app/"},{"@type":"ListItem","position":2,"name":"Gefährdungsbeurteilung","item":"https://schutzdex.dexware.app/ratgeber-gefaehrdungsbeurteilung.html"},{"@type":"ListItem","position":3,"name":"Gefährdungsbeurteilung Reinigung","item":"https://schutzdex.dexware.app/ratgeber-gefaehrdungsbeurteilung-reinigung.html"}]}</script>
 </head>
 <body>
-  <div class="sitehead">
-    <div class="wrap">
-      <header>
-        <a href="index.html" class="logo"><img src="assets/apps/schutzdex.webp" alt="SchutzDex Logo" width="40" height="40" /></a>
-        <span class="brand">SchutzDex</span>
-        <span class="nav-spacer"></span>
-        <nav class="nav">
-          <a href="index.html#features">Funktionen</a>
-          <a href="ratgeber-gefaehrdungsbeurteilung.html">Gefährdungsbeurteilung</a>
-          <a href="ratgeber-unterweisung.html" class="nav-cta">Ratgeber</a>
-        </nav>
-      </header>
-    </div>
-  </div>
+<!-- dxu:kopf --><div class="dxu-top"><div class="dxu-in"><a class="dxu-brand" href="/"><img src="/assets/apps/schutzdex-192.webp" alt="" width="34" height="34" /><span>Schutz<b>Dex</b></span></a><nav class="dxu-nav" aria-label="Seiten"><a href="/#funktionen">Funktionen</a><a href="/#preise">Preise</a><a href="/#faq">FAQ</a><a href="/ratgeber-unterweisung.html">Ratgeber</a><a class="dxu-btn" href="https://play.google.com/store/apps/details?id=com.safedex.app&amp;referrer=utm_source%3Dschutzdex-ratgeber%26utm_medium%3Dweb%26utm_campaign%3Dgefaehrdungsbeurteilung-reinigung" target="_blank" rel="noopener">App laden</a></nav></div><i class="dxu-lesen" aria-hidden="true"></i></div><!-- /dxu:kopf -->
 
-  <div class="wrap">
+    <div class="wrap">
     <article>
       <div class="kicker">Ratgeber · Gefährdungsbeurteilung nach Gewerk</div>
       <h1>Gefährdungsbeurteilung Reinigung: <span class="hl">Muster für Gebäudereinigung &amp; Reinigungskräfte</span></h1>
