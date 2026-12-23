@@ -58,7 +58,7 @@
 
   <div class="wrap" role="main">
         <h1>Datenschutzerklärung</h1>
-    <p class="muted">Stand: 02.12.2026 · Gilt für die App „SchutzDex" und diese Website.</p>
+    <p class="muted">Stand: 23.12.2026 · Gilt für die App „SchutzDex" und diese Website.</p>
 
 
     <h2>1. Verantwortlicher</h2>
@@ -87,18 +87,42 @@
       <tr><td>Konto: E-Mail, ggf. Name (über Supabase Auth / Google Sign-In)</td><td>Registrierung, Login, Vertragsabwicklung</td><td>Art. 6 Abs. 1 lit. b DSGVO</td></tr>
       <tr><td>Betriebsdaten: Firmenname, Branche, Land, Mitarbeiterzahl</td><td>Bereitstellung der App-Funktionen</td><td>Art. 6 Abs. 1 lit. b DSGVO</td></tr>
       <tr><td>Mitarbeiterdaten: Name, Tätigkeit, optional E-Mail/Telefon, Eintrittsdatum</td><td>Zuweisung &amp; Nachweis von Unterweisungen</td><td>Art. 6 Abs. 1 lit. c DSGVO (gesetzl. Pflicht des Betriebs), Verarbeitung im Auftrag</td></tr>
-      <tr><td>Unterweisungs-Nachweise: Prüfergebnis, Zeitstempel, digitale Unterschrift (Bild), Geräteinfo</td><td>Nachvollziehbarer Compliance-Nachweis</td><td>Art. 6 Abs. 1 lit. c DSGVO, Verarbeitung im Auftrag</td></tr>
+      <tr><td>Sprache der Unterweisung je Mitarbeiter/in (freiwillige Angabe des Betriebs; ohne Angabe Deutsch)</td><td>Unterweisung zusätzlich zum deutschen Text in dieser Sprache anzeigen</td><td>Verarbeitung im Auftrag; ob er die Angabe macht, entscheidet der Betrieb</td></tr>
+      <tr><td>Unterweisungs-Nachweise: Prüfergebnis, Zeitstempel, digitale Unterschrift (Bild), Geräteinfo, Sprache der Unterweisung und Prüfwert (Hash) der gezeigten Übersetzung</td><td>Nachvollziehbarer Compliance-Nachweis</td><td>Art. 6 Abs. 1 lit. c DSGVO, Verarbeitung im Auftrag</td></tr>
+      <tr><td>Übersetzte Unterweisungen: Titel, Text, Fragen und Antworten, Sprache, KI-Modell, Zeitpunkt, Prüfwert des deutschen Textes; ohne Bezug zu einzelnen Mitarbeitenden</td><td>Wiederverwendung: Jede Unterweisung wird je Sprache nur einmal übersetzt</td><td>Art. 6 Abs. 1 lit. b DSGVO</td></tr>
+      <tr><td>Zahl der KI-Aufrufe je Konto bzw. IP-Adresse (je Minute und Tag, bei Übersetzungen über 30 Tage) und Gesamtzahl der Übersetzungen; ohne Inhalte</td><td>Begrenzung der Kosten, Schutz vor Missbrauch</td><td>Art. 6 Abs. 1 lit. f DSGVO</td></tr>
       <tr><td>Zahlungs-/Abo-Status (über RevenueCat, Apple/Google, beim Kauf im Browser Paddle)</td><td>Verwaltung kostenpflichtiger Abos</td><td>Art. 6 Abs. 1 lit. b DSGVO</td></tr>
       <tr><td>Technische Nutzungs-/Fehlerdaten</td><td>Betrieb, Sicherheit, Fehlerbehebung</td><td>Art. 6 Abs. 1 lit. f DSGVO</td></tr>
     </table>
 
-    <h2>4. KI-Generierung von Unterweisungsinhalten</h2>
+    <h2>4. KI-Funktionen: Unterweisungen erstellen und übersetzen</h2>
     <p>
-      Zum Erstellen von Unterweisungs- und Gefährdungsbeurteilungs-Vorlagen rufen wir über einen eigenen
-      Server-Proxy (Cloudflare Worker) das KI-Modell <strong>Anthropic Claude</strong> auf. An die KI werden
+      <strong>Erstellen.</strong> Zum Erstellen von Unterweisungs- und Gefährdungsbeurteilungs-Vorlagen rufen wir über einen eigenen
+      Server-Proxy (Cloudflare Worker) das KI-Modell <strong>Anthropic Claude</strong> auf. Dabei werden an die KI
       ausschließlich <strong>nicht-personenbezogene</strong> Parameter übergeben (z. B. Branche, Tätigkeit, gewählte Themen, Land).
-      <strong>Personenbezogene Mitarbeiterdaten werden nicht an die KI übermittelt.</strong> Die generierten Inhalte
-      sind eine fachliche Hilfestellung und ersetzen keine individuelle Prüfung.
+      <strong>Namen, Kontaktdaten, Unterschriften und Testergebnisse Ihrer Mitarbeitenden werden nicht an die KI übermittelt.</strong>
+      Die generierten Inhalte sind eine fachliche Hilfestellung und ersetzen keine individuelle Prüfung.
+    </p>
+    <p>
+      <strong>Übersetzen.</strong> Sie können bei einem Mitarbeiter oder einer Mitarbeiterin eine andere Sprache als Deutsch
+      auswählen, sobald Ihre App-Version diese Funktion enthält. Die Angabe ist freiwillig. Die App zeigt die Unterweisung dann in dieser Sprache und
+      darunter den deutschen Text. Die Übersetzung erstellt ebenfalls Anthropic Claude über unseren Server-Proxy, wenn Sie die
+      Unterweisung zum ersten Mal in dieser Sprache starten oder vorab laden. Danach wird sie gespeichert und nur dann neu
+      erstellt, wenn sich der deutsche Text ändert.
+    </p>
+    <ul>
+      <li><strong>An die KI übermittelt werden:</strong> Titel, Text, Kernpunkte, Fragen und Antwortmöglichkeiten der
+        Unterweisung sowie die Zielsprache.</li>
+      <li><strong>Nicht übermittelt werden:</strong> Name, Tätigkeit und E-Mail-Adresse der Mitarbeitenden, Unterschrift,
+        Testergebnis und der Name Ihres Betriebs aus Ihrem Profil.</li>
+      <li><strong>Bitte beachten:</strong> Steht im Text der Unterweisung selbst ein Name, zum Beispiel der einer Ansprechperson,
+        wird er als Teil dieses Textes mit übermittelt. Schreiben Sie dort keine Namen hinein, wenn Sie das nicht möchten.</li>
+      <li><strong>Sprachen:</strong> Bulgarisch, Dänisch, Englisch, Finnisch, Französisch, Italienisch, Kroatisch, Niederländisch,
+        Norwegisch, Polnisch, Rumänisch, Schwedisch, Tschechisch, Türkisch und Ungarisch.</li>
+    </ul>
+    <p>
+      Die Übersetzung entsteht automatisch, es gilt der deutsche Text. Eine Kopie liegt auch auf dem Handy, damit die
+      Unterweisung ohne Netz möglich ist; beim Abmelden wird sie dort gelöscht.
     </p>
 
     <h2>4a. E-Mails von uns</h2>
@@ -130,8 +154,8 @@
     <h2>5. Empfänger / Auftragsverarbeiter</h2>
     <ul>
       <li><strong>Supabase</strong> (Supabase Pte. Ltd., Singapur; Datenbank, Auth, Datei-Speicher) — Hosting in der EU-Region; EU-Standardvertragsklauseln.</li>
-      <li><strong>Cloudflare</strong> (Cloudflare, Inc., USA; KI-Proxy / Worker) — KI-Schnittstelle im globalen Netz, keine Speicherung der Inhalte; EU-Standardvertragsklauseln.</li>
-      <li><strong>Anthropic</strong> (Anthropic PBC, USA; KI-Modell Claude) — siehe Abschnitt 4, ohne personenbezogene Daten.</li>
+      <li><strong>Cloudflare</strong> (Cloudflare, Inc., USA; KI-Proxy / Worker) — KI-Schnittstelle im globalen Netz, keine Speicherung der Inhalte, nur Zählung der Aufrufe; EU-Standardvertragsklauseln.</li>
+      <li><strong>Anthropic</strong> (Anthropic PBC, USA; KI-Modell Claude) — Umfang siehe Abschnitt 4, ohne Namen, Kontaktdaten, Unterschriften und Testergebnisse Ihrer Mitarbeitenden; EU-Standardvertragsklauseln.</li>
       <li><strong>RevenueCat</strong> (RevenueCat, Inc., USA; Kaufstatus mit pseudonymer Kennung, bei einem Kauf im Browser zusätzlich die E-Mail-Adresse Ihres Kontos; EU-Standardvertragsklauseln) sowie <strong>Apple</strong> / <strong>Google</strong> — Abo- und Zahlungsabwicklung über die App-Stores.</li>
       <li><strong>Paddle</strong> (Paddle.com Market Limited, Vereinigtes Königreich; eigenständig verantwortlich; Angemessenheitsbeschluss der EU-Kommission) — nur bei einem Kauf im Browser: Verkäufer, Bestellvorgang und Zahlungsabwicklung; erhält die E-Mail-Adresse und die Kauf-Kennung Ihres Kontos, die im Bestellvorgang eingegebenen Daten und technisch bedingt Ihre IP-Adresse.</li>
       <li><strong>Brevo</strong> (Sendinblue SAS, Frankreich) — Versand von Anmelde-, Bestätigungs- und Passwort-Mails.</li>
@@ -153,6 +177,11 @@
       Vorgaben des jeweiligen Betriebs aufbewahrt. Nachweis-Datensätze sind unveränderlich gespeichert, um die
       Beweiskraft zu sichern.
     </p>
+    <p>
+      Die bei einem Mitarbeiter oder einer Mitarbeiterin gewählte Sprache wird zusammen mit diesem Eintrag gelöscht. Im Nachweis bleiben die Sprache
+      der Unterweisung und der Prüfwert der Übersetzung erhalten, bis das Konto gelöscht wird. Übersetzungen werden mit
+      der Unterweisung oder dem Konto gelöscht.
+    </p>
 
     <h2>7. Ihre Rechte</h2>
     <p>
@@ -166,7 +195,7 @@
     <p>
       Sie können Ihr Konto und alle zugehörigen Daten jederzeit direkt in der App unter
       „Einstellungen → Konto löschen" endgültig löschen. Die Löschung umfasst Betriebs- und
-      Mitarbeiterdaten, Unterweisungen, Nachweise und Unterschriften und kann nicht rückgängig
+      Mitarbeiterdaten, Unterweisungen samt Übersetzungen, Nachweise und Unterschriften und kann nicht rückgängig
       gemacht werden. Alternativ können Sie die Löschung per E-Mail an
       datenschutz@dexware.app beantragen.
     </p>
