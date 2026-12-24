@@ -65,7 +65,7 @@
   <div class="wrap" role="main">
         <p class="translation" role="note">To jest tłumaczenie. Prawnie wiążąca jest <a href="/avv.html" hreflang="de" lang="de">wersja niemiecka</a>.</p>
 <h1>Umowa powierzenia przetwarzania danych osobowych (AVV)</h1>
-    <p class="stand">zgodnie z art. 28 RODO · Stan na: 23.12.2026</p>
+    <p class="stand">zgodnie z art. 28 RODO · Stan na: 24.12.2026</p>
 
     <div class="note"><strong>Co się zmieniło (23.12.2026):</strong> w jednej z kolejnych wersji aplikacji SchutzDex będzie mógł wyświetlać instruktaże BHP dodatkowo w języku pracowników. Nowe są w związku z tym język instruktażu w § 3 oraz tłumaczenie przez Anthropic w § 7. § 3 wymienia teraz także inne rodzaje danych, które były przetwarzane już wcześniej. Nie dochodzą żadne nowe dalsze podmioty przetwarzające.</div>
 
@@ -107,9 +107,9 @@
     <h2>§ 6 Środki techniczne i organizacyjne (art. 32 RODO)</h2>
     <ul>
       <li>Przechowywanie w centrach danych w regionie UE (Frankfurt am Main); szyfrowanie transmisji (TLS) i przechowywanych danych u dostawcy hostingu.</li>
-      <li>Ścisłe oddzielenie firm na poziomie bazy danych (reguły bezpieczeństwa na poziomie wierszy dla każdej organizacji); role (właściciel/pracownik) ze stopniowanymi uprawnieniami; logowanie hasłem lub kontem Google/Apple.</li>
-      <li>Zdjęcia w prywatnej pamięci masowej; dostęp wyłącznie przez ograniczone czasowo, podpisane linki dla członków organizacji.</li>
-      <li>Niezmienność potwierdzeń: wpisy są dokumentowane w sposób ciągły; korekty wyłącznie jako oznaczone anulowania. Potwierdzenia otrzymują kod weryfikacyjny obliczany przez serwer (SHA-256); późniejsze zmiany są technicznie zablokowane.</li>
+      <li>Ścisłe oddzielenie firm na poziomie bazy danych (reguły bezpieczeństwa na poziomie wierszy dla każdej organizacji); w każdej firmie dostęp ma tylko konto właściciela; logowanie hasłem lub kontem Google/Apple.</li>
+      <li>Podpisy są zapisywane w bazie danych razem z potwierdzeniem, a nie jako osobne pliki.</li>
+      <li>Niezmienność potwierdzeń: wpisy są dokumentowane w sposób ciągły. Potwierdzenia otrzymują kod weryfikacyjny obliczany przez serwer (SHA-256); późniejsze zmiany są technicznie zablokowane.</li>
       <li>Kopie zapasowe: własne kopie zapasowe usługodawcy (bez kopii zapasowych wykonywanych przez usługodawcę hostingowego); są one nadpisywane najpóźniej po 30 dniach, kopie poza stanowiskiem pracy wyłącznie w postaci zaszyfrowanej.</li>
       <li>Minimalizacja danych (np. brak lokalizacji w tle).</li>
     </ul>
@@ -117,7 +117,7 @@
     <h2>§ 7 Dalsze podmioty przetwarzające</h2>
     <p>Użytkownik wyraża zgodę na korzystanie z usług następujących dalszych podmiotów przetwarzających:</p>
     <ul>
-      <li>Supabase Pte. Ltd., Singapur (baza danych, logowanie, magazyn plików) – hosting w regionie UE (Frankfurt nad Menem), standardowe klauzule umowne UE</li>
+      <li>Supabase Pte. Ltd., Singapur (baza danych, logowanie) – hosting w regionie UE (Frankfurt nad Menem), standardowe klauzule umowne UE</li>
       <li>Cloudflare, Inc. (serwer/worker dla interfejsów) – przetwarzanie w ramach zapytania, standardowe klauzule umowne UE (interfejs AI)</li>
       <li>Anthropic PBC, USA (propozycje i tłumaczenia AI) – tylko gdy użytkownik tworzy treści z pomocą AI, rozpoczyna instruktaż w innym języku lub pobiera tłumaczenie z wyprzedzeniem, standardowe klauzule umowne UE; nie są przekazywane nazwiska ani podpisy pracowników, chyba że użytkownik sam wpisze nazwiska w pola lub w tekst instruktażu</li>
       <li>Brevo (Sendinblue SAS, Francja; wysyłka e-maili dotyczących logowania, potwierdzenia i hasła) – przetwarzanie w UE</li>
@@ -127,7 +127,7 @@
     <p>O zamierzonych zmianach usługodawca informuje z wyprzedzeniem w odpowiedni sposób (np. na tej stronie i e-mailem do właściciela); użytkownik może wnieść sprzeciw z ważnej przyczyny związanej z ochroną danych.</p>
 
     <h2>§ 8 Usunięcie i zwrot danych</h2>
-    <p>Po zakończeniu korzystania lub w przypadku usunięcia konta przez właściciela dane firmy, w tym zdjęcia, są usuwane, o ile nie istnieje ustawowy obowiązek przechowywania po stronie usługodawcy. Przed usunięciem użytkownik może zabezpieczyć swoje potwierdzenia w formie PDF lub eksportu; użytkownik odpowiada za przestrzeganie własnych obowiązków przechowywania. Kopie zapasowe usługodawcy są nadpisywane najpóźniej po 30 dniach.</p>
+    <p>Po zakończeniu korzystania lub w przypadku usunięcia konta przez właściciela dane firmy są usuwane, o ile nie istnieje ustawowy obowiązek przechowywania po stronie usługodawcy. Przed usunięciem użytkownik może zabezpieczyć swoje potwierdzenia w formie PDF lub eksportu; użytkownik odpowiada za przestrzeganie własnych obowiązków przechowywania. Kopie zapasowe usługodawcy są nadpisywane najpóźniej po 30 dniach.</p>
 
     <h2>§ 9 Postanowienia końcowe</h2>
     <p>W pozostałym zakresie obowiązuje <a href="/pl/terms.html">Regulamin</a>. W razie sprzeczności z innymi uzgodnieniami pierwszeństwo mają postanowienia niniejszej umowy dotyczące ochrony danych. Obowiązuje prawo Republiki Austrii.</p>

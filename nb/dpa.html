@@ -65,7 +65,7 @@
   <div class="wrap" role="main">
         <p class="translation" role="note">Dette er en oversettelse. Det er <a href="/avv.html" hreflang="de" lang="de">den tyske versjonen</a> som er rettslig bindende.</p>
 <h1>Databehandler&shy;avtale (AVV)</h1>
-    <p class="stand">etter GDPR art. 28 · Sist oppdatert: 23.12.2026</p>
+    <p class="stand">etter GDPR art. 28 · Sist oppdatert: 24.12.2026</p>
 
     <div class="note"><strong>Hva som er endret (23.12.2026):</strong> I en kommende appversjon kan SchutzDex også vise sikkerhetsgjennomganger på de ansattes språk. Nytt i den forbindelse er språket for gjennomgangen i § 3 og oversettelsen hos Anthropic i § 7. § 3 nevner nå også andre typer opplysninger som er blitt behandlet også tidligere. Det kommer ingen nye underdatabehandlere til.</div>
 
@@ -107,9 +107,9 @@
     <h2>§ 6 Tekniske og organisatoriske tiltak (GDPR art. 32)</h2>
     <ul>
       <li>Lagring i datasentre i EU-regionen (Frankfurt am Main); kryptering av overføringen (TLS) og av de lagrede dataene hos vertstjenesteleverandøren.</li>
-      <li>Streng atskillelse av bedriftene på databasenivå (sikkerhetsregler på radnivå per organisasjon); roller (eier/medarbeider) med graderte rettigheter; innlogging med passord eller Google-/Apple-konto.</li>
-      <li>Bilder i et privat lager; tilgang bare via tidsbegrensede, signerte lenker for medlemmer av organisasjonen.</li>
-      <li>Uforanderlig dokumentasjon: Oppføringer dokumenteres fortløpende; korrigeringer bare som merkede annulleringer. Dokumentasjonen får en kontrollkode beregnet av serveren (SHA-256); senere endringer er teknisk sperret.</li>
+      <li>Streng atskillelse av bedriftene på databasenivå (sikkerhetsregler på radnivå per organisasjon); i hver bedrift har bare eierens konto tilgang; innlogging med passord eller Google-/Apple-konto.</li>
+      <li>Underskrifter lagres i databasen sammen med dokumentasjonen, ikke som egne filer.</li>
+      <li>Uforanderlig dokumentasjon: Oppføringer dokumenteres fortløpende. Dokumentasjonen får en kontrollkode beregnet av serveren (SHA-256); senere endringer er teknisk sperret.</li>
       <li>Sikkerhetskopiering: tilbyderens egne sikkerhetskopier (ingen sikkerhetskopiering hos vertstjenesteleverandøren); de overskrives senest etter 30 dager, kopier utenfor arbeidsplassen bare kryptert.</li>
       <li>Dataminimering (f.eks. ingen posisjonsbestemmelse i bakgrunnen).</li>
     </ul>
@@ -117,7 +117,7 @@
     <h2>§ 7 Underdatabehandlere</h2>
     <p>Brukeren godkjenner bruken av følgende underdatabehandlere:</p>
     <ul>
-      <li>Supabase Pte. Ltd., Singapore (database, innlogging, fillagring) — drift i EU-regionen (Frankfurt am Main), EUs standard personvernbestemmelser</li>
+      <li>Supabase Pte. Ltd., Singapore (database, innlogging) — drift i EU-regionen (Frankfurt am Main), EUs standard personvernbestemmelser</li>
       <li>Cloudflare, Inc. (server/worker for grensesnitt) — behandling i forbindelse med forespørselen, EUs standard personvernbestemmelser (KI-grensesnitt)</li>
       <li>Anthropic PBC, USA (KI-forslag og oversettelser) — bare når brukeren lager innhold med KI, starter en gjennomgang på et annet språk eller laster inn oversettelsen på forhånd, EUs standard personvernbestemmelser; det overføres ingen navn på eller underskrifter fra ansatte, med mindre brukeren selv skriver navn i inndatafeltene eller i teksten til en gjennomgang</li>
       <li>Brevo (Sendinblue SAS, Frankrike; sending av innloggings-, bekreftelses- og passord-e-poster) — behandling i EU</li>
@@ -127,7 +127,7 @@
     <p>Om planlagte endringer informerer tilbyderen på forhånd på egnet måte (f.eks. på denne siden og på e-post til eieren); brukeren kan protestere av vektig personvernrettslig grunn.</p>
 
     <h2>§ 8 Sletting og tilbakelevering</h2>
-    <p>Etter at bruken er avsluttet, eller når eieren sletter kontoen, slettes bedriftens data inkludert bildene, med mindre tilbyderen har en lovpålagt oppbevaringsplikt. Før slettingen kan brukeren sikre dokumentasjonen sin som PDF eller eksport; brukeren er ansvarlig for å overholde egne oppbevaringsplikter. Tilbyderens sikkerhetskopier overskrives senest etter 30 dager.</p>
+    <p>Etter at bruken er avsluttet, eller når eieren sletter kontoen, slettes bedriftens data, med mindre tilbyderen har en lovpålagt oppbevaringsplikt. Før slettingen kan brukeren sikre dokumentasjonen sin som PDF eller eksport; brukeren er ansvarlig for å overholde egne oppbevaringsplikter. Tilbyderens sikkerhetskopier overskrives senest etter 30 dager.</p>
 
     <h2>§ 9 Sluttbestemmelser</h2>
     <p>For øvrig gjelder <a href="/nb/terms.html">vilkårene</a>. Ved motstrid med andre avtaler går bestemmelsene om personvern i denne avtalen foran. Republikken Østerrikes rett gjelder.</p>

@@ -59,7 +59,7 @@
   <div class="wrap" role="main">
 <!-- sprachen:start --><style>nav.langs { margin: 0 0 6px; display: flex; flex-wrap: wrap; gap: 0 14px; font-size: 13.5px; } nav.langs :is(a, span) { padding: 6px 0; } nav.langs [aria-current] { color: var(--tinte); font-weight: 600; }</style><nav class="langs" aria-label="Sprache"><span lang="de" aria-current="page">Deutsch</span><a href="/en/dpa.html" hreflang="en" lang="en">English</a><a href="/fr/dpa.html" hreflang="fr" lang="fr">Français</a><a href="/it/dpa.html" hreflang="it" lang="it">Italiano</a><a href="/nl/dpa.html" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/dpa.html" hreflang="pl" lang="pl">Polski</a><a href="/cs/dpa.html" hreflang="cs" lang="cs">Čeština</a><a href="/hu/dpa.html" hreflang="hu" lang="hu">Magyar</a><a href="/ro/dpa.html" hreflang="ro" lang="ro">Română</a><a href="/bg/dpa.html" hreflang="bg" lang="bg">Български</a><a href="/fi/dpa.html" hreflang="fi" lang="fi">Suomi</a><a href="/sv/dpa.html" hreflang="sv" lang="sv">Svenska</a><a href="/nb/dpa.html" hreflang="nb" lang="nb">Norsk bokmål</a><a href="/da/dpa.html" hreflang="da" lang="da">Dansk</a><a href="/hr/dpa.html" hreflang="hr" lang="hr">Hrvatski</a><a href="/tr/dpa.html" hreflang="tr" lang="tr">Türkçe</a></nav><!-- sprachen:ende -->
         <h1>Auftrags&shy;verarbeitungs&shy;vertrag (AVV)</h1>
-    <p class="stand">gemäß Art. 28 DSGVO · Stand: 23.12.2026</p>
+    <p class="stand">gemäß Art. 28 DSGVO · Stand: 24.12.2026</p>
 
     <div class="note"><strong>Was sich geändert hat (23.12.2026):</strong> SchutzDex kann Unterweisungen in einer kommenden App-Version
       zusätzlich in der Sprache der Beschäftigten anzeigen. Neu sind dafür in § 3 die Sprache der Unterweisung und in § 7 bei
@@ -118,13 +118,11 @@
     <ul>
       <li>Speicherung in Rechenzentren der EU-Region (Frankfurt am Main); Verschlüsselung der Übertragung (TLS) und der
         gespeicherten Daten beim Hosting-Anbieter.</li>
-      <li>Strikte Trennung der Betriebe auf Datenbank-Ebene (Zeilen-Sicherheitsregeln je Organisation); Rollen
-        (Inhaber/Mitarbeiter) mit abgestuften Rechten; Anmeldung mit Passwort bzw. Google/Apple-Konto.</li>
-      <li>Fotos in einem privaten Speicher; Zugriff nur über zeitlich begrenzte, signierte Links für Mitglieder der
-        Organisation.</li>
-      <li>Unveränderlichkeit von Nachweisen: Einträge sind fortlaufend dokumentiert; Korrekturen nur als gekennzeichnete
-        Stornierungen. Nachweise erhalten einen vom Server berechneten Prüfcode (SHA-256); spätere Änderungen sind
-        technisch gesperrt.</li>
+      <li>Strikte Trennung der Betriebe auf Datenbank-Ebene (Zeilen-Sicherheitsregeln je Organisation); je Betrieb hat nur
+        das Konto des Inhabers Zugriff; Anmeldung mit Passwort bzw. Google/Apple-Konto.</li>
+      <li>Unterschriften werden zusammen mit dem Nachweis in der Datenbank gespeichert, nicht als einzelne Dateien.</li>
+      <li>Unveränderlichkeit von Nachweisen: Einträge sind fortlaufend dokumentiert. Nachweise erhalten einen vom Server
+        berechneten Prüfcode (SHA-256); spätere Änderungen sind technisch gesperrt.</li>
       <li>Datensicherung: eigene Sicherungskopien des Anbieters (keine Sicherung durch den Hosting-Dienstleister); sie
         werden nach spätestens 30 Tagen überschrieben, Kopien außerhalb des Arbeitsplatzes nur verschlüsselt.</li>
       <li>Datenminimierung (z. B. keine Hintergrund-Ortung).</li>
@@ -133,7 +131,7 @@
     <h2>§ 7 Unterauftragsverarbeiter</h2>
     <p>Der Nutzer genehmigt den Einsatz folgender Unterauftragsverarbeiter:</p>
     <ul>
-      <li>Supabase Pte. Ltd., Singapur (Datenbank, Anmeldung, Dateispeicher) — Hosting in der EU-Region (Frankfurt am Main), EU-Standardvertragsklauseln</li>
+      <li>Supabase Pte. Ltd., Singapur (Datenbank, Anmeldung) — Hosting in der EU-Region (Frankfurt am Main), EU-Standardvertragsklauseln</li>
       <li>Cloudflare, Inc. (Server/Worker für Schnittstellen) — Verarbeitung im Rahmen der Anfrage, EU-Standardvertragsklauseln (KI-Schnittstelle)</li>
       <li>Anthropic PBC, USA (KI-Vorschläge und Übersetzungen) — nur wenn der Nutzer Inhalte mit KI erstellt, eine Unterweisung in einer anderen Sprache startet oder die Übersetzung vorab lädt, EU-Standardvertragsklauseln; es werden keine Namen oder Unterschriften der Beschäftigten übermittelt, außer der Nutzer schreibt Namen selbst in die Eingabefelder oder in den Text einer Unterweisung</li>
       <li>Brevo (Sendinblue SAS, Frankreich; Versand von Anmelde-, Bestätigungs- und Passwort-Mails) — Verarbeitung in der EU</li>
@@ -145,7 +143,7 @@
 
     <h2>§ 8 Löschung und Rückgabe</h2>
     <p>Nach Ende der Nutzung bzw. bei Löschung des Kontos durch den Inhaber werden die Daten des Betriebs
-      einschließlich der Fotos gelöscht, soweit keine gesetzliche Aufbewahrungspflicht des Anbieters besteht. Vor
+      gelöscht, soweit keine gesetzliche Aufbewahrungspflicht des Anbieters besteht. Vor
       der Löschung kann der Nutzer seine Nachweise als PDF bzw. Export sichern; der Nutzer ist für die Einhaltung
       eigener Aufbewahrungspflichten verantwortlich. Sicherungskopien des Anbieters werden spätestens nach 30 Tagen
       überschrieben.</p>

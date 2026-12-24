@@ -65,7 +65,7 @@
   <div class="wrap" role="main">
         <p class="translation" role="note">This is a translation. <a href="/avv.html" hreflang="de" lang="de">The German version</a> is legally binding.</p>
 <h1>Data Processing Agreement (DPA)</h1>
-    <p class="stand">pursuant to Art. 28 GDPR · As of: 23 Dec 2026</p>
+    <p class="stand">pursuant to Art. 28 GDPR · As of: 24 Dec 2026</p>
 
     <div class="note"><strong>What has changed (23 Dec 2026):</strong> In an upcoming app version, SchutzDex will also be able to display safety briefings in the employees’ language. For this, the briefing language in § 3 and translation by Anthropic in § 7 are new. § 3 now also names further types of data that were already being processed before. No new sub-processors are added.</div>
 
@@ -107,9 +107,9 @@
     <h2>§ 6 Technical and organisational measures (Art. 32 GDPR)</h2>
     <ul>
       <li>Storage in data centres in the EU region (Frankfurt am Main); encryption of the transmission (TLS) and of the stored data at the hosting provider.</li>
-      <li>Strict separation of businesses at database level (row-level security rules per organisation); roles (owner/team member) with graduated rights; sign-in with password or Google/Apple account.</li>
-      <li>Photos in private storage; access only via time-limited, signed links for members of the organisation.</li>
-      <li>Immutability of records: entries are documented continuously; corrections only as marked cancellations. Records receive a verification code calculated by the server (SHA-256); later changes are technically blocked.</li>
+      <li>Strict separation of businesses at database level (row-level security rules per organisation); within each business, only the owner’s account has access; sign-in with password or Google/Apple account.</li>
+      <li>Signatures are stored in the database together with the record, not as separate files.</li>
+      <li>Immutability of records: entries are documented continuously. Records receive a verification code calculated by the server (SHA-256); later changes are technically blocked.</li>
       <li>Data backup: the Provider’s own backup copies (no backup by the hosting service provider); they are overwritten after 30 days at the latest, and copies outside the workplace are only kept encrypted.</li>
       <li>Data minimisation (e.g. no background location tracking).</li>
     </ul>
@@ -117,7 +117,7 @@
     <h2>§ 7 Sub-processors</h2>
     <p>The user authorises the use of the following sub-processors:</p>
     <ul>
-      <li>Supabase Pte. Ltd., Singapore (database, sign-in, file storage) — hosting in the EU region (Frankfurt am Main), EU standard contractual clauses</li>
+      <li>Supabase Pte. Ltd., Singapore (database, sign-in) — hosting in the EU region (Frankfurt am Main), EU standard contractual clauses</li>
       <li>Cloudflare, Inc. (server/worker for interfaces) — processing in the course of the request, EU Standard Contractual Clauses (AI interface)</li>
       <li>Anthropic PBC, USA (AI suggestions and translations) — only if the user creates content with AI, starts a briefing in another language or loads the translation in advance, EU Standard Contractual Clauses; no names or signatures of employees are transmitted, unless the user personally enters names in the input fields or in the text of a briefing</li>
       <li>Brevo (Sendinblue SAS, France; sending of sign-in, confirmation and password emails) — processing in the EU</li>
@@ -127,7 +127,7 @@
     <p>The Provider informs in advance of intended changes in a suitable manner (e.g. on this page and by email to the owner); the user may object for an important reason under data protection law.</p>
 
     <h2>§ 8 Deletion and return</h2>
-    <p>After the end of use or when the account is deleted by the owner, the data of the business including the photos is deleted, unless the Provider is subject to a statutory retention obligation. Before deletion, the User can save their records as PDF or export; the User is responsible for complying with their own retention obligations. The Provider’s backup copies are overwritten after 30 days at the latest.</p>
+    <p>After the end of use or when the account is deleted by the owner, the data of the business is deleted, unless the Provider is subject to a statutory retention obligation. Before deletion, the User can save their records as PDF or export; the User is responsible for complying with their own retention obligations. The Provider’s backup copies are overwritten after 30 days at the latest.</p>
 
     <h2>§ 9 Final provisions</h2>
     <p>In all other respects, the <a href="/en/terms.html">Terms and Conditions</a> apply. In the event of contradictions with other agreements, the provisions of this agreement on data protection take precedence. The law of the Republic of Austria applies.</p>

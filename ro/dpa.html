@@ -65,7 +65,7 @@
   <div class="wrap" role="main">
         <p class="translation" role="note">Aceasta este o traducere. Din punct de vedere juridic, prevalează <a href="/avv.html" hreflang="de" lang="de">versiunea în limba germană</a>.</p>
 <h1>Contract privind prelucrarea datelor de către persoana împuternicită de operator (AVV)</h1>
-    <p class="stand">conform art. 28 din RGPD · Actualizat: 23.12.2026</p>
+    <p class="stand">conform art. 28 din RGPD · Actualizat: 24.12.2026</p>
 
     <div class="note"><strong>Ce s-a schimbat (23.12.2026):</strong> într-o versiune viitoare a aplicației, SchutzDex va putea afișa instructajele de protecția muncii și în limba angajaților. Noi sunt în acest sens, la § 3, limba instructajului și, la § 7, traducerea de către Anthropic. § 3 menționează acum și alte tipuri de date care erau prelucrate deja până acum. Nu se adaugă alte persoane împuternicite noi.</div>
 
@@ -107,9 +107,9 @@
     <h2>§ 6 Măsuri tehnice și organizatorice (art. 32 din RGPD)</h2>
     <ul>
       <li>Stocare în centre de date din regiunea UE (Frankfurt am Main); criptarea transmisiei (TLS) și a datelor stocate la furnizorul de găzduire.</li>
-      <li>Separarea strictă a firmelor la nivelul bazei de date (reguli de securitate la nivel de rând pentru fiecare organizație); roluri (Proprietar/Angajat) cu drepturi diferențiate; autentificare cu parolă, respectiv cu cont Google/Apple.</li>
-      <li>Fotografii într-un spațiu de stocare privat; acces numai prin linkuri semnate, limitate în timp, pentru membrii organizației.</li>
-      <li>Inalterabilitatea dovezilor: înregistrările sunt documentate în mod continuu; corecturile se fac numai sub formă de anulări marcate. Dovezile primesc un cod de verificare calculat de server (SHA-256); modificările ulterioare sunt blocate tehnic.</li>
+      <li>Separarea strictă a firmelor la nivelul bazei de date (reguli de securitate la nivel de rând pentru fiecare organizație); în cadrul fiecărei firme are acces numai contul proprietarului; autentificare cu parolă, respectiv cu cont Google/Apple.</li>
+      <li>Semnăturile sunt salvate în baza de date împreună cu dovada, nu ca fișiere separate.</li>
+      <li>Inalterabilitatea dovezilor: înregistrările sunt documentate în mod continuu. Dovezile primesc un cod de verificare calculat de server (SHA-256); modificările ulterioare sunt blocate tehnic.</li>
       <li>Salvarea datelor: copii de siguranță proprii ale furnizorului (fără salvare de către furnizorul de servicii de găzduire); acestea sunt suprascrise după cel mult 30 de zile, iar copiile din afara locului de muncă sunt păstrate numai criptat.</li>
       <li>Minimizarea datelor (de ex. nicio localizare în fundal).</li>
     </ul>
@@ -117,7 +117,7 @@
     <h2>§ 7 Alte persoane împuternicite de operator</h2>
     <p>Utilizatorul autorizează recurgerea la următoarele alte persoane împuternicite de operator:</p>
     <ul>
-      <li>Supabase Pte. Ltd., Singapore (bază de date, conectare, stocare de fișiere) — găzduire în regiunea UE (Frankfurt pe Main), clauzele contractuale standard ale UE</li>
+      <li>Supabase Pte. Ltd., Singapore (bază de date, conectare) — găzduire în regiunea UE (Frankfurt pe Main), clauzele contractuale standard ale UE</li>
       <li>Cloudflare, Inc. (server/worker pentru interfețe) — prelucrare în cadrul solicitării, clauzele contractuale standard ale UE (interfață IA)</li>
       <li>Anthropic PBC, SUA (sugestii și traduceri IA) — numai dacă utilizatorul creează conținut cu IA, pornește un instructaj în altă limbă sau încarcă traducerea în prealabil, clauzele contractuale standard ale UE; nu se transmit nume sau semnături ale angajaților, cu excepția cazului în care utilizatorul scrie el însuși nume în câmpurile de introducere sau în textul unui instructaj</li>
       <li>Brevo (Sendinblue SAS, Franța; trimiterea e-mailurilor de conectare, de confirmare și de parolă) — prelucrare în UE</li>
@@ -127,7 +127,7 @@
     <p>Despre modificările intenționate, furnizorul informează în prealabil într-un mod adecvat (de ex. pe această pagină și prin e-mail către proprietar); utilizatorul poate formula obiecții din motive importante ce țin de protecția datelor.</p>
 
     <h2>§ 8 Ștergere și returnare</h2>
-    <p>După încetarea utilizării, respectiv la ștergerea contului de către proprietar, datele firmei, inclusiv fotografiile, sunt șterse, în măsura în care nu există o obligație legală de păstrare a furnizorului. Înainte de ștergere, utilizatorul își poate salva dovezile ca PDF, respectiv ca export; utilizatorul este responsabil pentru respectarea propriilor obligații de păstrare. Copiile de siguranță ale furnizorului sunt suprascrise după cel mult 30 de zile.</p>
+    <p>După încetarea utilizării, respectiv la ștergerea contului de către proprietar, datele firmei sunt șterse, în măsura în care nu există o obligație legală de păstrare a furnizorului. Înainte de ștergere, utilizatorul își poate salva dovezile ca PDF, respectiv ca export; utilizatorul este responsabil pentru respectarea propriilor obligații de păstrare. Copiile de siguranță ale furnizorului sunt suprascrise după cel mult 30 de zile.</p>
 
     <h2>§ 9 Dispoziții finale</h2>
     <p>În rest, se aplică <a href="/ro/terms.html">Termenii</a>. În caz de contradicții cu alte acorduri, prevalează prevederile acestui contract privind protecția datelor. Se aplică dreptul Republicii Austria.</p>

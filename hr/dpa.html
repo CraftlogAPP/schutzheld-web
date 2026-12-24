@@ -65,7 +65,7 @@
   <div class="wrap" role="main">
         <p class="translation" role="note">Ovo je prijevod. Pravno je obvezujuća <a href="/avv.html" hreflang="de" lang="de">njemačka verzija</a>.</p>
 <h1>Ugovor o obradi osobnih podataka (AVV)</h1>
-    <p class="stand">prema čl. 28. GDPR-a · Ažurirano: 23. prosinca 2026.</p>
+    <p class="stand">prema čl. 28. GDPR-a · Ažurirano: 24. prosinca 2026.</p>
 
     <div class="note"><strong>Što se promijenilo (23. prosinca 2026.):</strong> u jednoj od sljedećih verzija aplikacije SchutzDex će poduke moći prikazati i na jeziku zaposlenika. Novi su pritom jezik poduke u § 3 i prevođenje kod Anthropica u § 7. U § 3 sada su navedene i druge vrste podataka koje su se i dosad obrađivale. Novi podizvršitelji obrade ne dodaju se.</div>
 
@@ -107,9 +107,9 @@
     <h2>§ 6 Tehničke i organizacijske mjere (čl. 32. GDPR-a)</h2>
     <ul>
       <li>Pohrana u podatkovnim centrima u regiji EU-a (Frankfurt na Majni); šifriranje prijenosa (TLS) i podataka pohranjenih kod pružatelja hostinga.</li>
-      <li>Strogo odvajanje tvrtki na razini baze podataka (sigurnosna pravila na razini retka za svaku organizaciju); uloge (vlasnik/zaposlenik) sa stupnjevanim pravima; prijava lozinkom odnosno Google/Apple računom.</li>
-      <li>Fotografije u privatnoj pohrani; pristup samo putem vremenski ograničenih, potpisanih poveznica za članove organizacije.</li>
-      <li>Nepromjenjivost potvrda: unosi se dokumentiraju redom; ispravci samo kao označena storniranja. Potvrde dobivaju kontrolni kod koji izračunava poslužitelj (SHA-256); naknadne su promjene tehnički onemogućene.</li>
+      <li>Strogo odvajanje tvrtki na razini baze podataka (sigurnosna pravila na razini retka za svaku organizaciju); u svakoj tvrtki pristup ima samo račun vlasnika; prijava lozinkom odnosno Google/Apple računom.</li>
+      <li>Potpisi se pohranjuju u bazi podataka zajedno s potvrdom, a ne kao zasebne datoteke.</li>
+      <li>Nepromjenjivost potvrda: unosi se dokumentiraju redom. Potvrde dobivaju kontrolni kod koji izračunava poslužitelj (SHA-256); naknadne su promjene tehnički onemogućene.</li>
       <li>Sigurnosno kopiranje: vlastite sigurnosne kopije Pružatelja (bez sigurnosnog kopiranja kod pružatelja hostinga); prepisuju se najkasnije nakon 30 dana, a kopije izvan radnog mjesta samo su šifrirane.</li>
       <li>Smanjenje količine podataka (npr. bez praćenja lokacije u pozadini).</li>
     </ul>
@@ -117,7 +117,7 @@
     <h2>§ 7 Podizvršitelji obrade</h2>
     <p>Korisnik odobrava angažiranje sljedećih podizvršitelja obrade:</p>
     <ul>
-      <li>Supabase Pte. Ltd., Singapur (baza podataka, prijava, pohrana datoteka) — hosting u regiji EU-a (Frankfurt na Majni), standardne ugovorne klauzule EU-a</li>
+      <li>Supabase Pte. Ltd., Singapur (baza podataka, prijava) — hosting u regiji EU-a (Frankfurt na Majni), standardne ugovorne klauzule EU-a</li>
       <li>Cloudflare, Inc. (poslužitelj/worker za sučelja) — obrada u okviru upita, standardne ugovorne klauzule EU-a (AI sučelje)</li>
       <li>Anthropic PBC, SAD (AI prijedlozi i prijevodi) — samo ako korisnik izrađuje sadržaj uz pomoć AI-ja, pokrene poduku na drugom jeziku ili unaprijed učita prijevod, standardne ugovorne klauzule EU-a; imena i potpisi zaposlenika ne prosljeđuju se, osim ako korisnik sam upiše imena u polja za unos ili u tekst poduke</li>
       <li>Brevo (Sendinblue SAS, Francuska; slanje poruka za prijavu, potvrdu i lozinku) — obrada u EU-u</li>
@@ -127,7 +127,7 @@
     <p>O namjeravanim promjenama Pružatelj unaprijed obavještava na prikladan način (npr. na ovoj stranici i e-poštom vlasniku); korisnik može prigovoriti iz važnog razloga povezanog sa zaštitom podataka.</p>
 
     <h2>§ 8 Brisanje i vraćanje podataka</h2>
-    <p>Nakon završetka korištenja odnosno kada vlasnik izbriše račun, podaci tvrtke uključujući fotografije brišu se, osim ako za Pružatelja postoji zakonska obveza čuvanja. Prije brisanja korisnik može spremiti svoje potvrde kao PDF odnosno izvoz; korisnik je odgovoran za ispunjavanje vlastitih obveza čuvanja. Sigurnosne kopije Pružatelja prepisuju se najkasnije nakon 30 dana.</p>
+    <p>Nakon završetka korištenja odnosno kada vlasnik izbriše račun, podaci tvrtke brišu se, osim ako za Pružatelja postoji zakonska obveza čuvanja. Prije brisanja korisnik može spremiti svoje potvrde kao PDF odnosno izvoz; korisnik je odgovoran za ispunjavanje vlastitih obveza čuvanja. Sigurnosne kopije Pružatelja prepisuju se najkasnije nakon 30 dana.</p>
 
     <h2>§ 9 Završne odredbe</h2>
     <p>U ostalom vrijede <a href="/hr/terms.html">OUP</a>. U slučaju proturječja s drugim dogovorima prednost imaju odredbe ovog ugovora o zaštiti podataka. Primjenjuje se pravo Republike Austrije.</p>

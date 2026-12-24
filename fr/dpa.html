@@ -65,7 +65,7 @@
   <div class="wrap" role="main">
         <p class="translation" role="note">Ceci est une traduction. Seule <a href="/avv.html" hreflang="de" lang="de">la version allemande</a> fait foi juridiquement.</p>
 <h1>Contrat de sous-traitance (AVV)</h1>
-    <p class="stand">conformément à l’art. 28 du RGPD · Version du 23/12/2026</p>
+    <p class="stand">conformément à l’art. 28 du RGPD · Version du 24/12/2026</p>
 
     <div class="note"><strong>Ce qui a changé (23/12/2026) :</strong> dans une prochaine version de l’application, SchutzDex pourra en outre afficher les instructions de sécurité dans la langue des salariés. Sont nouveaux à cet effet la langue de l’instruction au § 3 et la traduction par Anthropic au § 7. Le § 3 mentionne désormais aussi d’autres types de données qui étaient déjà traités auparavant. Aucun nouveau sous-traitant ultérieur ne s’ajoute.</div>
 
@@ -107,9 +107,9 @@
     <h2>§ 6 Mesures techniques et organisationnelles (art. 32 du RGPD)</h2>
     <ul>
       <li>Stockage dans des centres de données de la région UE (Francfort-sur-le-Main) ; chiffrement de la transmission (TLS) et des données stockées chez l’hébergeur.</li>
-      <li>Séparation stricte des entreprises au niveau de la base de données (règles de sécurité au niveau des lignes par organisation) ; rôles (propriétaire/membre) avec des droits échelonnés ; connexion par mot de passe ou compte Google/Apple.</li>
-      <li>Photos dans un espace de stockage privé ; accès uniquement via des liens signés et limités dans le temps pour les membres de l’organisation.</li>
-      <li>Immuabilité des justificatifs : les entrées sont documentées de manière continue ; corrections uniquement sous forme d’annulations signalées comme telles. Les justificatifs reçoivent un code de vérification calculé par le serveur (SHA-256) ; les modifications ultérieures sont techniquement bloquées.</li>
+      <li>Séparation stricte des entreprises au niveau de la base de données (règles de sécurité au niveau des lignes par organisation) ; au sein de chaque entreprise, seul le compte du propriétaire a accès ; connexion par mot de passe ou compte Google/Apple.</li>
+      <li>Les signatures sont enregistrées dans la base de données avec le justificatif, et non sous forme de fichiers séparés.</li>
+      <li>Immuabilité des justificatifs : les entrées sont documentées de manière continue. Les justificatifs reçoivent un code de vérification calculé par le serveur (SHA-256) ; les modifications ultérieures sont techniquement bloquées.</li>
       <li>Sauvegarde des données : copies de sauvegarde propres au Prestataire (pas de sauvegarde par le prestataire d’hébergement) ; elles sont écrasées au plus tard après 30 jours, les copies conservées hors du poste de travail ne le sont que sous forme chiffrée.</li>
       <li>Minimisation des données (p. ex. aucune localisation en arrière-plan).</li>
     </ul>
@@ -117,7 +117,7 @@
     <h2>§ 7 Sous-traitants ultérieurs</h2>
     <p>L’utilisateur autorise le recours aux sous-traitants ultérieurs suivants :</p>
     <ul>
-      <li>Supabase Pte. Ltd., Singapour (base de données, connexion, stockage de fichiers) — hébergement dans la région UE (Francfort-sur-le-Main), clauses contractuelles types de l’UE</li>
+      <li>Supabase Pte. Ltd., Singapour (base de données, connexion) — hébergement dans la région UE (Francfort-sur-le-Main), clauses contractuelles types de l’UE</li>
       <li>Cloudflare, Inc. (serveur/worker pour les interfaces) — traitement dans le cadre de la demande, clauses contractuelles types de l’UE (interface d’IA)</li>
       <li>Anthropic PBC, États-Unis (suggestions et traductions par l’IA) — uniquement si l’utilisateur crée des contenus avec l’IA, démarre une instruction dans une autre langue ou charge la traduction à l’avance, clauses contractuelles types de l’UE ; aucun nom ni aucune signature des salariés n’est transmis, sauf si l’utilisateur inscrit lui-même des noms dans les champs de saisie ou dans le texte d’une instruction</li>
       <li>Brevo (Sendinblue SAS, France ; envoi des e-mails de connexion, de confirmation et de mot de passe) — traitement dans l’UE</li>
@@ -127,7 +127,7 @@
     <p>Le Prestataire informe au préalable, de manière appropriée, des modifications envisagées (p. ex. sur cette page et par e-mail au propriétaire) ; l’utilisateur peut s’y opposer pour un motif important relevant du droit de la protection des données.</p>
 
     <h2>§ 8 Effacement et restitution</h2>
-    <p>Après la fin de l’utilisation ou lors de la suppression du compte par le propriétaire, les données de l’entreprise, y compris les photos, sont effacées, sauf si le Prestataire est soumis à une obligation légale de conservation. Avant l’effacement, l’utilisateur peut sauvegarder ses justificatifs au format PDF ou par exportation ; l’utilisateur est responsable du respect de ses propres obligations de conservation. Les copies de sauvegarde du Prestataire sont écrasées au plus tard après 30 jours.</p>
+    <p>Après la fin de l’utilisation ou lors de la suppression du compte par le propriétaire, les données de l’entreprise sont effacées, sauf si le Prestataire est soumis à une obligation légale de conservation. Avant l’effacement, l’utilisateur peut sauvegarder ses justificatifs au format PDF ou par exportation ; l’utilisateur est responsable du respect de ses propres obligations de conservation. Les copies de sauvegarde du Prestataire sont écrasées au plus tard après 30 jours.</p>
 
     <h2>§ 9 Dispositions finales</h2>
     <p>Pour le reste, les <a href="/fr/terms.html">conditions générales</a> s’appliquent. En cas de contradiction avec d’autres accords, les dispositions du présent contrat relatives à la protection des données prévalent. Le droit de la République d’Autriche s’applique.</p>

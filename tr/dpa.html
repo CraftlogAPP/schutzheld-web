@@ -65,7 +65,7 @@
   <div class="wrap" role="main">
         <p class="translation" role="note">Bu bir çeviridir. Hukuken bağlayıcı olan <a href="/avv.html" hreflang="de" lang="de">Almanca metindir</a>.</p>
 <h1>Veri İşleme Sözleşmesi (AVV)</h1>
-    <p class="stand">GDPR madde 28 uyarınca · Güncelleme: 23 Aralık 2026</p>
+    <p class="stand">GDPR madde 28 uyarınca · Güncelleme: 24 Aralık 2026</p>
 
     <div class="note"><strong>Neler değişti (23 Aralık 2026):</strong> SchutzDex, gelecek bir uygulama sürümünde iş güvenliği eğitimlerini ek olarak çalışanların dilinde de gösterebilecek. Bunun için § 3’te eğitimin dili, § 7’de ise Anthropic’in yaptığı çeviri yenidir. § 3 artık daha önce de işlenen diğer veri türlerini de belirtmektedir. Yeni alt veri işleyen eklenmemektedir.</div>
 
@@ -107,9 +107,9 @@
     <h2>§ 6 Teknik ve organizasyonel önlemler (GDPR madde 32)</h2>
     <ul>
       <li>AB bölgesindeki (Frankfurt am Main) veri merkezlerinde saklama; aktarımın (TLS) ve barındırma sağlayıcısında saklanan verilerin şifrelenmesi.</li>
-      <li>İşletmelerin veri tabanı düzeyinde kesin olarak ayrılması (kuruluş başına satır düzeyinde güvenlik kuralları); kademeli yetkilere sahip roller (sahip/çalışan); şifre veya Google/Apple hesabıyla oturum açma.</li>
-      <li>Fotoğraflar özel bir depolama alanında; erişim yalnızca kuruluş üyeleri için süreyle sınırlı, imzalı bağlantılar üzerinden.</li>
-      <li>Belgelerin değiştirilemezliği: Kayıtlar sırayla belgelenir; düzeltmeler yalnızca işaretlenmiş iptaller olarak yapılır. Belgeler, sunucunun hesapladığı bir kontrol kodu (SHA-256) alır; sonradan değişiklik yapılması teknik olarak engellenmiştir.</li>
+      <li>İşletmelerin veri tabanı düzeyinde kesin olarak ayrılması (kuruluş başına satır düzeyinde güvenlik kuralları); her işletmede yalnızca işletme sahibinin hesabı erişebilir; şifre veya Google/Apple hesabıyla oturum açma.</li>
+      <li>İmzalar, belgeyle birlikte veri tabanında saklanır, ayrı dosyalar olarak değil.</li>
+      <li>Belgelerin değiştirilemezliği: Kayıtlar sırayla belgelenir. Belgeler, sunucunun hesapladığı bir kontrol kodu (SHA-256) alır; sonradan değişiklik yapılması teknik olarak engellenmiştir.</li>
       <li>Veri yedekleme: Sağlayıcının kendi yedek kopyaları (barındırma hizmet sağlayıcısı tarafından yedekleme yapılmaz); bunların üzerine en geç 30 gün sonra yazılır, iş yeri dışındaki kopyalar yalnızca şifreli olarak tutulur.</li>
       <li>Veri minimizasyonu (ör. arka planda konum takibi yapılmaz).</li>
     </ul>
@@ -117,7 +117,7 @@
     <h2>§ 7 Alt veri işleyenler</h2>
     <p>Kullanıcı, aşağıdaki alt veri işleyenlerin görevlendirilmesini onaylar:</p>
     <ul>
-      <li>Supabase Pte. Ltd., Singapur (veri tabanı, oturum açma, dosya depolama) — AB bölgesinde (Frankfurt am Main) barındırma, AB standart sözleşme maddeleri</li>
+      <li>Supabase Pte. Ltd., Singapur (veri tabanı, oturum açma) — AB bölgesinde (Frankfurt am Main) barındırma, AB standart sözleşme maddeleri</li>
       <li>Cloudflare, Inc. (arayüzler için sunucu/worker) — çağrı kapsamında işleme, AB standart sözleşme maddeleri (yapay zekâ arayüzü)</li>
       <li>Anthropic PBC, ABD (yapay zekâ önerileri ve çevirileri) — yalnızca kullanıcı yapay zekâ ile içerik oluşturduğunda, bir eğitimi başka bir dilde başlattığında veya çeviriyi önceden yüklediğinde, AB standart sözleşme maddeleri; kullanıcı giriş alanlarına veya bir eğitimin metnine kendisi ad yazmadıkça çalışanların adları veya imzaları iletilmez</li>
       <li>Brevo (Sendinblue SAS, Fransa; oturum açma, doğrulama ve şifre e-postalarının gönderimi) — AB’de işleme</li>
@@ -127,7 +127,7 @@
     <p>Sağlayıcı, planlanan değişiklikleri önceden uygun bir şekilde bildirir (ör. bu sayfada ve hesap sahibine e-postayla); kullanıcı, veri koruma hukukuna ilişkin önemli bir nedenle itiraz edebilir.</p>
 
     <h2>§ 8 Silme ve iade</h2>
-    <p>Kullanım sona erdikten sonra veya hesap sahibi hesabı sildiğinde, Sağlayıcının yasal bir saklama yükümlülüğü bulunmadığı ölçüde, işletmenin verileri fotoğraflar dâhil silinir. Kullanıcı silmeden önce belgelerini PDF veya dışa aktarma olarak kaydedebilir; kendi saklama yükümlülüklerine uyulmasından kullanıcı sorumludur. Sağlayıcının yedek kopyalarının üzerine en geç 30 gün sonra yazılır.</p>
+    <p>Kullanım sona erdikten sonra veya hesap sahibi hesabı sildiğinde, Sağlayıcının yasal bir saklama yükümlülüğü bulunmadığı ölçüde, işletmenin verileri silinir. Kullanıcı silmeden önce belgelerini PDF veya dışa aktarma olarak kaydedebilir; kendi saklama yükümlülüklerine uyulmasından kullanıcı sorumludur. Sağlayıcının yedek kopyalarının üzerine en geç 30 gün sonra yazılır.</p>
 
     <h2>§ 9 Son hükümler</h2>
     <p>Diğer konularda <a href="/tr/terms.html">Genel Kullanım Koşulları</a> geçerlidir. Başka anlaşmalarla çelişki olması hâlinde bu sözleşmenin veri korumaya ilişkin hükümleri önceliklidir. Avusturya Cumhuriyeti hukuku geçerlidir.</p>

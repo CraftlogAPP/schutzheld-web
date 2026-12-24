@@ -65,7 +65,7 @@
   <div class="wrap" role="main">
         <p class="translation" role="note">Detta är en översättning. Juridiskt gäller <a href="/avv.html" hreflang="de" lang="de">den tyska versionen</a>.</p>
 <h1>Personuppgifts&shy;biträdes&shy;avtal (PUB-avtal)</h1>
-    <p class="stand">enligt art. 28 GDPR · Senast uppdaterad: 23 december 2026</p>
+    <p class="stand">enligt art. 28 GDPR · Senast uppdaterad: 24 december 2026</p>
 
     <div class="note"><strong>Vad som har ändrats (23 december 2026):</strong> i en kommande appversion kan SchutzDex även visa säkerhetsgenomgångar på medarbetarnas språk. Nytt är därför genomgångens språk i § 3 och översättningen hos Anthropic i § 7. § 3 anger nu även andra typer av uppgifter som har behandlats redan tidigare. Inga nya underbiträden tillkommer.</div>
 
@@ -107,9 +107,9 @@
     <h2>§ 6 Tekniska och organisatoriska åtgärder (art. 32 GDPR)</h2>
     <ul>
       <li>Lagring i datacenter i EU-regionen (Frankfurt am Main); kryptering av överföringen (TLS) och av lagrade data hos webbhotellsleverantören.</li>
-      <li>Strikt åtskillnad mellan företagen på databasnivå (säkerhetsregler på radnivå per organisation); roller (ägare/medarbetare) med graderade behörigheter; inloggning med lösenord respektive Google-/Apple-konto.</li>
-      <li>Foton i en privat lagring; åtkomst endast via tidsbegränsade, signerade länkar för medlemmar i organisationen.</li>
-      <li>Oföränderlighet för rapporter: Poster dokumenteras löpande; rättelser endast som markerade makuleringar. Rapporter får en verifieringskod som beräknas av servern (SHA-256); senare ändringar är tekniskt spärrade.</li>
+      <li>Strikt åtskillnad mellan företagen på databasnivå (säkerhetsregler på radnivå per organisation); inom varje företag har bara ägarens konto åtkomst; inloggning med lösenord respektive Google-/Apple-konto.</li>
+      <li>Underskrifter sparas i databasen tillsammans med rapporten, inte som separata filer.</li>
+      <li>Oföränderlighet för rapporter: Poster dokumenteras löpande. Rapporter får en verifieringskod som beräknas av servern (SHA-256); senare ändringar är tekniskt spärrade.</li>
       <li>Säkerhetskopiering: leverantörens egna säkerhetskopior (ingen säkerhetskopiering av webbhotellsleverantören); de skrivs över senast efter 30 dagar, kopior utanför arbetsplatsen endast krypterade.</li>
       <li>Uppgiftsminimering (t.ex. ingen positionsbestämning i bakgrunden).</li>
     </ul>
@@ -117,7 +117,7 @@
     <h2>§ 7 Underbiträden</h2>
     <p>Användaren godkänner att följande underbiträden anlitas:</p>
     <ul>
-      <li>Supabase Pte. Ltd., Singapore (databas, inloggning, fillagring) – drift i EU-regionen (Frankfurt am Main), EU:s standardavtalsklausuler</li>
+      <li>Supabase Pte. Ltd., Singapore (databas, inloggning) – drift i EU-regionen (Frankfurt am Main), EU:s standardavtalsklausuler</li>
       <li>Cloudflare, Inc. (server/worker för gränssnitt) – behandling inom ramen för förfrågan, EU:s standardavtalsklausuler (AI-gränssnitt)</li>
       <li>Anthropic PBC, USA (AI-förslag och översättningar) – endast när användaren skapar innehåll med AI, startar en genomgång på ett annat språk eller laddar översättningen i förväg, EU:s standardavtalsklausuler; inga namn på eller underskrifter från medarbetare överförs, såvida inte användaren själv skriver namn i inmatningsfälten eller i texten till en genomgång</li>
       <li>Brevo (Sendinblue SAS, Frankrike; utskick av inloggnings-, bekräftelse- och lösenordsmejl) – behandling i EU</li>
@@ -127,7 +127,7 @@
     <p>Om planerade ändringar informerar leverantören i förväg på lämpligt sätt (t.ex. på den här sidan och per e-post till ägaren); användaren kan invända av viktigt dataskyddsrättsligt skäl.</p>
 
     <h2>§ 8 Radering och återlämnande</h2>
-    <p>Efter att användningen har upphört respektive när ägaren raderar kontot raderas företagets uppgifter inklusive fotona, i den mån leverantören inte har någon lagstadgad bevarandeskyldighet. Före raderingen kan användaren spara sina rapporter som PDF respektive export; användaren ansvarar för att följa egna bevarandeskyldigheter. Leverantörens säkerhetskopior skrivs över senast efter 30 dagar.</p>
+    <p>Efter att användningen har upphört respektive när ägaren raderar kontot raderas företagets uppgifter, i den mån leverantören inte har någon lagstadgad bevarandeskyldighet. Före raderingen kan användaren spara sina rapporter som PDF respektive export; användaren ansvarar för att följa egna bevarandeskyldigheter. Leverantörens säkerhetskopior skrivs över senast efter 30 dagar.</p>
 
     <h2>§ 9 Slutbestämmelser</h2>
     <p>I övrigt gäller <a href="/sv/terms.html">villkoren</a>. Vid motstridigheter med andra överenskommelser har bestämmelserna i detta avtal om dataskydd företräde. Republiken Österrikes rätt gäller.</p>

@@ -65,7 +65,7 @@
   <div class="wrap" role="main">
         <p class="translation" role="note">Ez egy fordítás. Jogilag <a href="/avv.html" hreflang="de" lang="de">a német nyelvű változat</a> az irányadó.</p>
 <h1>Adat&shy;feldolgozási szerző&shy;dés (AVV)</h1>
-    <p class="stand">a GDPR 28. cikke szerint · Utolsó frissítés: 2026. 12. 23.</p>
+    <p class="stand">a GDPR 28. cikke szerint · Utolsó frissítés: 2026. 12. 24.</p>
 
     <div class="note"><strong>Mi változott (2026. 12. 23.):</strong> a SchutzDex az app egyik következő verziójában a munkavédelmi oktatásokat a munkavállalók nyelvén is meg tudja majd jeleníteni. Ehhez új elem a 3. §-ban az oktatás nyelve és a 7. §-ban az Anthropicnál a fordítás. A 3. § mostantól további olyan adatfajtákat is megnevez, amelyeket már eddig is kezeltünk. Új további adatfeldolgozók nem kerülnek bevonásra.</div>
 
@@ -107,9 +107,9 @@
     <h2>6. § Technikai és szervezési intézkedések (GDPR 32. cikk)</h2>
     <ul>
       <li>Tárolás az EU-régió (Frankfurt am Main) adatközpontjaiban; az átvitel (TLS) és a tárolt adatok titkosítása a tárhelyszolgáltatónál.</li>
-      <li>A cégek szigorú elkülönítése adatbázisszinten (szervezetenkénti sorszintű biztonsági szabályok); szerepkörök (Tulajdonos/Munkatárs) lépcsőzetes jogosultságokkal; bejelentkezés jelszóval, illetve Google-/Apple-fiókkal.</li>
-      <li>Fotók privát tárhelyen; hozzáférés csak időben korlátozott, aláírt linkeken keresztül a szervezet tagjai számára.</li>
-      <li>Az igazolások megváltoztathatatlansága: a bejegyzések folyamatosan dokumentáltak; javítások csak megjelölt sztornóként. Az igazolások a szerver által számított ellenőrző kódot (SHA-256) kapnak; a későbbi módosítások technikailag zárolva vannak.</li>
+      <li>A cégek szigorú elkülönítése adatbázisszinten (szervezetenkénti sorszintű biztonsági szabályok); cégenként csak a tulajdonos fiókjának van hozzáférése; bejelentkezés jelszóval, illetve Google-/Apple-fiókkal.</li>
+      <li>Az aláírásokat az igazolással együtt az adatbázisban tároljuk, nem külön fájlokként.</li>
+      <li>Az igazolások megváltoztathatatlansága: a bejegyzések folyamatosan dokumentáltak. Az igazolások a szerver által számított ellenőrző kódot (SHA-256) kapnak; a későbbi módosítások technikailag zárolva vannak.</li>
       <li>Adatmentés: a Szolgáltató saját biztonsági másolatai (a tárhelyszolgáltató nem végez mentést); ezek legkésőbb 30 nap után felülíródnak, a munkahelyen kívüli másolatok csak titkosítva.</li>
       <li>Adattakarékosság (pl. nincs háttérben történő helymeghatározás).</li>
     </ul>
@@ -117,7 +117,7 @@
     <h2>7. § További adatfeldolgozók</h2>
     <p>A Felhasználó engedélyezi a következő további adatfeldolgozók igénybevételét:</p>
     <ul>
-      <li>Supabase Pte. Ltd., Szingapúr (adatbázis, bejelentkezés, fájltárhely) — tárhely az uniós régióban (Frankfurt am Main), uniós általános adatvédelmi kikötések</li>
+      <li>Supabase Pte. Ltd., Szingapúr (adatbázis, bejelentkezés) — tárhely az uniós régióban (Frankfurt am Main), uniós általános adatvédelmi kikötések</li>
       <li>Cloudflare, Inc. (kiszolgáló/worker az interfészekhez) — feldolgozás a kérés keretében, uniós általános adatvédelmi kikötések (MI-interfész)</li>
       <li>Anthropic PBC, USA (MI-javaslatok és fordítások) — csak akkor, ha a Felhasználó MI-vel készít tartalmakat, más nyelven indít el egy oktatást, vagy előre betölti a fordítást, uniós általános adatvédelmi kikötések; a munkavállalók nevét vagy aláírását nem továbbítjuk, kivéve, ha a Felhasználó maga ír neveket a beviteli mezőkbe vagy egy oktatás szövegébe</li>
       <li>Brevo (Sendinblue SAS, Franciaország; bejelentkezési, megerősítő és jelszóval kapcsolatos e-mailek küldése) — adatkezelés az EU-ban</li>
@@ -127,7 +127,7 @@
     <p>A tervezett változásokról a Szolgáltató előzetesen, megfelelő módon tájékoztat (pl. ezen az oldalon és e-mailben a tulajdonosnak); a Felhasználó fontos adatvédelmi okból kifogást emelhet.</p>
 
     <h2>8. § Törlés és visszaadás</h2>
-    <p>A használat befejezése után, illetve ha a tulajdonos törli a fiókot, a cég adatai – beleértve a fotókat – törlésre kerülnek, amennyiben a Szolgáltatót nem terheli jogszabályi megőrzési kötelezettség. A törlés előtt a Felhasználó PDF-ként, illetve exportként mentheti igazolásait; a Felhasználó felelős saját megőrzési kötelezettségeinek betartásáért. A Szolgáltató biztonsági másolatai legkésőbb 30 nap után felülíródnak.</p>
+    <p>A használat befejezése után, illetve ha a tulajdonos törli a fiókot, a cég adatai törlésre kerülnek, amennyiben a Szolgáltatót nem terheli jogszabályi megőrzési kötelezettség. A törlés előtt a Felhasználó PDF-ként, illetve exportként mentheti igazolásait; a Felhasználó felelős saját megőrzési kötelezettségeinek betartásáért. A Szolgáltató biztonsági másolatai legkésőbb 30 nap után felülíródnak.</p>
 
     <h2>9. § Záró rendelkezések</h2>
     <p>Egyebekben az <a href="/hu/terms.html">ÁSZF</a> irányadó. Más megállapodásokkal való ellentmondás esetén jelen szerződés adatvédelmi rendelkezései elsőbbséget élveznek. Az Osztrák Köztársaság joga irányadó.</p>

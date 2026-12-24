@@ -65,7 +65,7 @@
   <div class="wrap" role="main">
         <p class="translation" role="note">Toto je překlad. Právně závazné je <a href="/avv.html" hreflang="de" lang="de">německé znění</a>.</p>
 <h1>Smlouva o zpracování osobních údajů (AVV)</h1>
-    <p class="stand">podle čl. 28 GDPR · Stav: 23. 12. 2026</p>
+    <p class="stand">podle čl. 28 GDPR · Stav: 24. 12. 2026</p>
 
     <div class="note"><strong>Co se změnilo (23. 12. 2026):</strong> SchutzDex bude v některé z příštích verzí aplikace umět zobrazit školení navíc v jazyce zaměstnanců. Nově je kvůli tomu v § 3 uveden jazyk školení a v § 7 u společnosti Anthropic překládání. § 3 nyní uvádí také další druhy údajů, které se zpracovávaly již dříve. Žádní noví další zpracovatelé nepřibývají.</div>
 
@@ -107,9 +107,9 @@
     <h2>§ 6 Technická a organizační opatření (čl. 32 GDPR)</h2>
     <ul>
       <li>Ukládání v datových centrech regionu EU (Frankfurt nad Mohanem); šifrování přenosu (TLS) a uložených dat u poskytovatele hostingu.</li>
-      <li>Striktní oddělení firem na úrovni databáze (pravidla zabezpečení na úrovni řádků pro každou organizaci); role (majitel/člen týmu) s odstupňovanými právy; přihlášení heslem, resp. účtem Google/Apple.</li>
-      <li>Fotografie v soukromém úložišti; přístup pouze prostřednictvím časově omezených podepsaných odkazů pro členy organizace.</li>
-      <li>Neměnnost dokladů: Záznamy jsou dokumentovány průběžně; opravy pouze jako označená storna. Doklady dostávají ověřovací kód vypočtený serverem (SHA-256); pozdější změny jsou technicky zablokovány.</li>
+      <li>Striktní oddělení firem na úrovni databáze (pravidla zabezpečení na úrovni řádků pro každou organizaci); v každé firmě má přístup pouze účet majitele; přihlášení heslem, resp. účtem Google/Apple.</li>
+      <li>Podpisy se ukládají do databáze společně s dokladem, ne jako samostatné soubory.</li>
+      <li>Neměnnost dokladů: Záznamy jsou dokumentovány průběžně. Doklady dostávají ověřovací kód vypočtený serverem (SHA-256); pozdější změny jsou technicky zablokovány.</li>
       <li>Zálohování dat: vlastní záložní kopie poskytovatele (žádné zálohování poskytovatelem hostingových služeb); ty se přepisují nejpozději po 30 dnech, kopie mimo pracoviště pouze šifrovaně.</li>
       <li>Minimalizace údajů (např. žádné určování polohy na pozadí).</li>
     </ul>
@@ -117,7 +117,7 @@
     <h2>§ 7 Další zpracovatelé</h2>
     <p>Uživatel schvaluje zapojení těchto dalších zpracovatelů:</p>
     <ul>
-      <li>Supabase Pte. Ltd., Singapur (databáze, přihlašování, úložiště souborů) — hosting v regionu EU (Frankfurt nad Mohanem), standardní smluvní doložky EU</li>
+      <li>Supabase Pte. Ltd., Singapur (databáze, přihlašování) — hosting v regionu EU (Frankfurt nad Mohanem), standardní smluvní doložky EU</li>
       <li>Cloudflare, Inc. (server/worker pro rozhraní) – zpracování v rámci požadavku, standardní smluvní doložky EU (rozhraní AI)</li>
       <li>Anthropic PBC, USA (návrhy a překlady pomocí AI) – pouze pokud uživatel vytváří obsah s pomocí AI, spustí školení v jiném jazyce nebo předem načte překlad, standardní smluvní doložky EU; jména ani podpisy zaměstnanců se nepředávají, ledaže uživatel sám napíše jména do vstupních polí nebo do textu školení</li>
       <li>Brevo (Sendinblue SAS, Francie; odesílání přihlašovacích a potvrzovacích e-mailů a e-mailů k heslu) – zpracování v EU</li>
@@ -127,7 +127,7 @@
     <p>O zamýšlených změnách informuje poskytovatel předem vhodným způsobem (např. na této stránce a e-mailem majiteli); uživatel může ze závažného důvodu týkajícího se ochrany osobních údajů vznést námitku.</p>
 
     <h2>§ 8 Výmaz a vrácení</h2>
-    <p>Po skončení užívání, resp. při smazání účtu majitelem se údaje firmy včetně fotografií vymažou, pokud poskytovateli nevzniká zákonná povinnost uchovávání. Před výmazem si uživatel může své doklady zálohovat jako PDF, resp. export; uživatel odpovídá za dodržování vlastních povinností uchovávání. Záložní kopie poskytovatele se přepisují nejpozději po 30 dnech.</p>
+    <p>Po skončení užívání, resp. při smazání účtu majitelem se údaje firmy vymažou, pokud poskytovateli nevzniká zákonná povinnost uchovávání. Před výmazem si uživatel může své doklady zálohovat jako PDF, resp. export; uživatel odpovídá za dodržování vlastních povinností uchovávání. Záložní kopie poskytovatele se přepisují nejpozději po 30 dnech.</p>
 
     <h2>§ 9 Závěrečná ustanovení</h2>
     <p>Jinak platí <a href="/cs/terms.html">obchodní podmínky</a>. V případě rozporu s jinými ujednáními mají ustanovení této smlouvy týkající se ochrany osobních údajů přednost. Platí právo Rakouské republiky.</p>
