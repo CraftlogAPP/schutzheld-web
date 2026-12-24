@@ -22,7 +22,7 @@ Unterweisen und unterschreiben lassen läuft in der App. Im Dexware-Dashboard am
 ## Preise
 
 - Gratis (zum Ausprobieren): 1 Unterweisung; Bis 2 Mitarbeiter; Verständnis-Check; Unterschriebener Nachweis in der App
-- Pro: 14,99 € im Monat oder 119,99 € im Jahr. Enthält: Unbegrenzt Unterweisungen per KI; Unbegrenzt Mitarbeiter; Gefährdungsbeurteilung mit Bestätigung als PDF; PDF-Nachweise exportieren & teilen; Eigenes Logo & Akzentfarbe
+- Pro: 14,99 € im Monat oder 119,99 € im Jahr. Enthält: Unbegrenzt Unterweisungen; Unbegrenzt Mitarbeiter; Gefährdungsbeurteilung mit Bestätigung als PDF; PDF-Nachweise exportieren & teilen; Eigenes Logo & Akzentfarbe
 - Dexware Suite (Prüf-Paket): alle 9 Prüf-Apps der Suite (GurtDex, ToreDex, GerüstDex, FeuerDex, LeiterDex, RegalDex, PrüfDex, SchutzDex, HebeDex) für 24,99 € im Monat oder 199,99 € im Jahr (entspricht 16,67 € im Monat), ab 3 Prüf-Apps günstiger als einzeln.
 - Preise inkl. MwSt., Abo jederzeit kündbar.
 
