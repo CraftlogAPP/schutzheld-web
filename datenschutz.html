@@ -60,7 +60,7 @@
   <div class="wrap" role="main">
 <!-- sprachen:start --><style>nav.langs { margin: 0 0 6px; display: flex; flex-wrap: wrap; gap: 0 14px; font-size: 13.5px; } nav.langs :is(a, span) { padding: 6px 0; } nav.langs [aria-current] { color: var(--tinte); font-weight: 600; }</style><nav class="langs" aria-label="Sprache"><span lang="de" aria-current="page">Deutsch</span><a href="/en/privacy.html" hreflang="en" lang="en">English</a><a href="/fr/privacy.html" hreflang="fr" lang="fr">Français</a><a href="/it/privacy.html" hreflang="it" lang="it">Italiano</a><a href="/nl/privacy.html" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/privacy.html" hreflang="pl" lang="pl">Polski</a><a href="/cs/privacy.html" hreflang="cs" lang="cs">Čeština</a><a href="/hu/privacy.html" hreflang="hu" lang="hu">Magyar</a><a href="/ro/privacy.html" hreflang="ro" lang="ro">Română</a><a href="/bg/privacy.html" hreflang="bg" lang="bg">Български</a><a href="/fi/privacy.html" hreflang="fi" lang="fi">Suomi</a><a href="/sv/privacy.html" hreflang="sv" lang="sv">Svenska</a><a href="/nb/privacy.html" hreflang="nb" lang="nb">Norsk bokmål</a><a href="/da/privacy.html" hreflang="da" lang="da">Dansk</a><a href="/hr/privacy.html" hreflang="hr" lang="hr">Hrvatski</a><a href="/tr/privacy.html" hreflang="tr" lang="tr">Türkçe</a></nav><!-- sprachen:ende -->
         <h1>Datenschutzerklärung</h1>
-    <p class="muted">Stand: 24.12.2026 · Gilt für die App „SchutzDex" und diese Website.</p>
+    <p class="muted">Stand: 25.12.2026 · Gilt für die App „SchutzDex" und diese Website.</p>
     <div class="note"><strong>Was sich geändert hat (23.12.2026):</strong> SchutzDex kann Unterweisungen in einer kommenden App-Version
       zusätzlich in der Sprache der Mitarbeitenden anzeigen. Neu ist dafür die freiwillige Angabe der Sprache; den Text der Unterweisung
       übersetzt Anthropic Claude (Abschnitte 3 und 4). Außerdem steht jetzt genauer da, was wie lange gespeichert bleibt (Abschnitt 6).</div>
@@ -95,7 +95,7 @@
       <tr><td>Sprache der Unterweisung je Mitarbeiter/in (freiwillige Angabe des Betriebs; ohne Angabe Deutsch). Gemeint ist nur die Sprache der Unterweisung, nicht Herkunft oder Staatsangehörigkeit.</td><td>Unterweisung zusätzlich zum deutschen Text in dieser Sprache anzeigen</td><td>Verarbeitung im Auftrag; ob er die Angabe macht, entscheidet der Betrieb</td></tr>
       <tr><td>Unterweisungs-Nachweise: Name, Prüfergebnis, Zeitstempel, digitale Unterschrift (Bild), Name der unterweisenden Person, Geräteinfo (Betriebssystem und Version), Sprache der Unterweisung und Prüfwert (Hash) der gezeigten Übersetzung</td><td>Nachvollziehbarer Compliance-Nachweis</td><td>Art. 6 Abs. 1 lit. c DSGVO, soweit der Betrieb gesetzlich dazu verpflichtet ist, sonst lit. f (berechtigtes Interesse an sicherer Arbeit und am Nachweis der Unterweisungen); Verarbeitung im Auftrag</td></tr>
       <tr><td>Übersetzte Unterweisungen: Titel, Text, Fragen und Antworten, Sprache, KI-Modell, Zeitpunkt, Prüfwert des deutschen Textes; nicht mit einzelnen Mitarbeitenden verknüpft</td><td>Wiederverwendung: Jede Unterweisung wird je Sprache und Textfassung nur einmal übersetzt</td><td>Verarbeitung im Auftrag</td></tr>
-      <tr><td>Zahl der KI-Aufrufe je Konto bzw. IP-Adresse (je Minute und Tag, bei Übersetzungen über 30 Tage) und Gesamtzahl der Übersetzungen; ohne Inhalte</td><td>Begrenzung der Kosten, Schutz vor Missbrauch</td><td>Art. 6 Abs. 1 lit. f DSGVO</td></tr>
+      <tr><td>Zahl der KI-Aufrufe je Konto bzw. IP-Adresse (je Minute, Tag und 7 Tage, bei Übersetzungen über 30 Tage), Gesamtzahl der KI-Aufrufe und Gesamtzahl der Übersetzungen; ohne Inhalte</td><td>Begrenzung der Kosten, Schutz vor Missbrauch</td><td>Art. 6 Abs. 1 lit. f DSGVO</td></tr>
       <tr><td>Zahlungs-/Abo-Status (über RevenueCat, Apple/Google, beim Kauf im Browser Paddle)</td><td>Verwaltung kostenpflichtiger Abos</td><td>Art. 6 Abs. 1 lit. b DSGVO</td></tr>
       <tr><td>Technische Nutzungs-/Fehlerdaten</td><td>Betrieb, Sicherheit, Fehlerbehebung</td><td>Art. 6 Abs. 1 lit. f DSGVO</td></tr>
     </table>
@@ -175,7 +175,7 @@
     <h2>5. Empfänger / Auftragsverarbeiter</h2>
     <ul>
       <li><strong>Supabase</strong> (Supabase Pte. Ltd., Singapur; Datenbank, Auth) — Hosting in der EU-Region; EU-Standardvertragsklauseln.</li>
-      <li><strong>Cloudflare</strong> (Cloudflare, Inc., USA; KI-Proxy / Worker) — KI-Schnittstelle im globalen Netz, keine Speicherung der Inhalte, nur Zählung der Aufrufe; EU-Standardvertragsklauseln.</li>
+      <li><strong>Cloudflare</strong> (Cloudflare, Inc., USA; KI-Proxy / Worker) — KI-Schnittstelle im globalen Netz, keine Speicherung der Inhalte, nur Zählung der Aufrufe; Fehlermeldungen des Servers bleiben höchstens 7 Tage gespeichert, ohne IP-Adresse und ohne Inhalte; EU-Standardvertragsklauseln.</li>
       <li><strong>Anthropic</strong> (Anthropic PBC, USA; KI-Modell Claude) — Umfang und Speicherdauer siehe Abschnitt 4, ohne Namen, Kontaktdaten, Unterschriften und Testergebnisse aus Ihrer Mitarbeiterliste und Ihren Nachweisen; EU-Standardvertragsklauseln.</li>
       <li><strong>RevenueCat</strong> (RevenueCat, Inc., USA; Kaufstatus mit pseudonymer Kennung, bei einem Kauf im Browser zusätzlich die E-Mail-Adresse Ihres Kontos; EU-Standardvertragsklauseln) sowie <strong>Apple</strong> / <strong>Google</strong> — Abo- und Zahlungsabwicklung über die App-Stores. Die App verbindet sich beim Öffnen mit RevenueCat, auch ohne Abo und ohne Anmeldung. Dabei wird technisch bedingt die IP-Adresse des Geräts übertragen. RevenueCat leitet daraus das Land ab und speichert die IP-Adresse nach eigenen Angaben nicht. Einen genauen Standort erfasst RevenueCat nicht. Das Land sehen wir auch in unserer Auswertung bei RevenueCat. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Abo verwalten) und Art. 6 Abs. 1 lit. f DSGVO (erkennen, ob ein Abo besteht, und Auswertung).</li>
       <li><strong>Paddle</strong> (Paddle.com Market Limited, Vereinigtes Königreich; eigenständig verantwortlich; Angemessenheitsbeschluss der EU-Kommission) — nur bei einem Kauf im Browser: Verkäufer, Bestellvorgang und Zahlungsabwicklung; erhält die E-Mail-Adresse und die Kauf-Kennung Ihres Kontos, die im Bestellvorgang eingegebenen Daten und technisch bedingt Ihre IP-Adresse.</li>
@@ -215,8 +215,7 @@
     </p>
     <p>
       <strong>Zähler der KI-Aufrufe.</strong> Der Zähler wird nach Ablauf des Zeitraums gelöscht, spätestens nach 30 Tagen.
-      Ältere Zähler aus der Zeit vor dieser Umstellung (Dezember 2026) enthalten nur eine Anzahl und einen Zeitpunkt. Sie werden gelöscht, wenn
-      die KI-Funktion erneut genutzt wird und der Zeitraum danach abgelaufen ist, sonst mit einer späteren Umstellung des Servers.
+      Ältere Zähler aus der Zeit vor dieser Umstellung (Dezember 2026) enthalten nur eine Anzahl und einen Zeitpunkt. Sie werden mit einer späteren Umstellung des Servers gelöscht.
     </p>
     <p>
       <strong>Sicherungskopien</strong> werden spätestens nach 30 Tagen überschrieben.

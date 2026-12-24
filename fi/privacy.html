@@ -66,7 +66,7 @@
   <div class="wrap" role="main">
         <p class="translation" role="note">Tämä on käännös saksan kielestä. <a href="/datenschutz.html" hreflang="de">Avaa saksankielinen versio</a></p>
 <h1>Tietosuojaseloste</h1>
-    <p class="muted">Päivitetty: 24.12.2026 · Koskee ”SchutzDex”-sovellusta ja tätä verkkosivustoa.</p>
+    <p class="muted">Päivitetty: 25.12.2026 · Koskee ”SchutzDex”-sovellusta ja tätä verkkosivustoa.</p>
     <div class="note"><strong>Mikä on muuttunut (23.12.2026):</strong> SchutzDex pystyy jossakin tulevassa sovellusversiossa näyttämään turvallisuusopastukset myös työntekijöiden kielellä. Uutta on tätä varten vapaaehtoinen kielitieto; opastuksen tekstin kääntää Anthropic Claude (kohdat 3 ja 4). Lisäksi nyt kerrotaan tarkemmin, mitä säilytetään ja kuinka kauan (kohta 6).</div>
 
 
@@ -89,7 +89,7 @@
       <tr><td>Opastuksen kieli työntekijäkohtaisesti (yrityksen vapaaehtoinen tieto; ilman tietoa saksa). Tarkoitetaan vain opastuksen kieltä, ei alkuperää eikä kansalaisuutta.</td><td>Opastuksen näyttäminen saksankielisen tekstin lisäksi myös tällä kielellä</td><td>Käsittely toimeksiannosta; yritys päättää, antaako se tiedon</td></tr>
       <tr><td>Opastustodisteet: nimi, testitulos, aikaleima, digitaalinen allekirjoitus (kuva), opastuksen antajan nimi, laitetiedot (käyttöjärjestelmä ja versio), opastuksen kieli ja näytetyn käännöksen tarkistearvo (hash)</td><td>Jäljitettävä todiste velvoitteiden noudattamisesta</td><td>GDPR 6 artiklan 1 kohdan c alakohta, jos laki velvoittaa yritystä tähän, muuten f alakohta (oikeutettu etu: turvallinen työskentely ja opastusten todentaminen); käsittely toimeksiannosta</td></tr>
       <tr><td>Käännetyt opastukset: otsikko, teksti, kysymykset ja vastaukset, kieli, tekoälymalli, ajankohta, saksankielisen tekstin tarkistearvo; ei yhdistetty yksittäisiin työntekijöihin</td><td>Uudelleenkäyttö: kukin opastus käännetään kieltä ja tekstiversiota kohden vain kerran</td><td>Käsittely toimeksiannosta</td></tr>
-      <tr><td>Tekoälykutsujen määrä tiliä tai IP-osoitetta kohden (minuutissa ja päivässä, käännöksissä 30 päivän ajalta) sekä käännösten kokonaismäärä; ilman sisältöä</td><td>Kustannusten rajaaminen, suojaus väärinkäytöltä</td><td>GDPR 6 artiklan 1 kohdan f alakohta</td></tr>
+      <tr><td>Tekoälykutsujen määrä tiliä tai IP-osoitetta kohden (minuutissa, päivässä ja 7 päivän ajalta, käännöksissä 30 päivän ajalta), tekoälykutsujen kokonaismäärä sekä käännösten kokonaismäärä; ilman sisältöä</td><td>Kustannusten rajaaminen, suojaus väärinkäytöltä</td><td>GDPR 6 artiklan 1 kohdan f alakohta</td></tr>
       <tr><td>Maksun/tilauksen tila (RevenueCatin, Applen/Googlen, selaimessa ostettaessa Paddlen kautta)</td><td>Maksullisten tilausten hallinta</td><td>GDPR 6 artiklan 1 kohdan b alakohta</td></tr>
       <tr><td>Tekniset käyttö- ja virhetiedot</td><td>Toiminta, turvallisuus, virheiden korjaaminen</td><td>GDPR 6 artiklan 1 kohdan f alakohta</td></tr>
     </table>
@@ -121,7 +121,7 @@
     <h2>5. Henkilötietojen käsittelijät &amp; vastaanottajat</h2>
     <ul>
       <li><strong>Supabase</strong> (Supabase Pte. Ltd., Singapore; tietokanta, todennus) — hosting EU-alueella; EU:n vakiosopimuslausekkeet.</li>
-      <li><strong>Cloudflare</strong> (Cloudflare, Inc., Yhdysvallat; tekoälyn välityspalvelin / worker) — tekoälyrajapinta maailmanlaajuisessa verkossa, sisältöä ei tallenneta, ainoastaan kutsut lasketaan; EU:n vakiosopimuslausekkeet.</li>
+      <li><strong>Cloudflare</strong> (Cloudflare, Inc., Yhdysvallat; tekoälyn välityspalvelin / worker) — tekoälyrajapinta maailmanlaajuisessa verkossa, sisältöä ei tallenneta, ainoastaan kutsut lasketaan; palvelimen virheilmoitukset säilytetään enintään 7 päivää ilman IP-osoitetta ja sisältöä; EU:n vakiosopimuslausekkeet.</li>
       <li><strong>Anthropic</strong> (Anthropic PBC, Yhdysvallat; tekoälymalli Claude) — laajuus ja säilytysaika, ks. kohta 4, ilman työntekijäluettelosi ja todisteidesi nimiä, yhteystietoja, allekirjoituksia ja testituloksia; EU:n vakiosopimuslausekkeet.</li>
       <li><strong>RevenueCat</strong> (RevenueCat, Inc., Yhdysvallat; oston tila pseudonyymillä tunnisteella, selaimessa tehdyssä ostossa lisäksi tilisi sähköpostiosoite; EU:n vakiosopimuslausekkeet) sekä <strong>Apple</strong> / <strong>Google</strong> — tilausten ja maksujen käsittely sovelluskauppojen kautta. Kun sovellus avataan, se muodostaa yhteyden RevenueCatiin, myös ilman tilausta ja kirjautumista. Samalla laitteen IP-osoite välittyy teknisistä syistä. RevenueCat päättelee siitä maan eikä oman ilmoituksensa mukaan tallenna IP-osoitetta. RevenueCat ei kerää tarkkaa sijaintia. Näemme maan myös RevenueCatin tilastoissamme. Oikeusperuste: tietosuoja-asetuksen 6 artiklan 1 kohdan b alakohta (tilauksen hallinta) ja tietosuoja-asetuksen 6 artiklan 1 kohdan f alakohta (sen selvittäminen, onko tilaus olemassa, sekä tilastot).</li>
       <li><strong>Paddle</strong> (Paddle.com Market Limited, Yhdistynyt kuningaskunta; itsenäinen rekisterinpitäjä; EU-komission riittävyyspäätös) — vain selaimessa tehdyssä ostossa: myyjä, tilausprosessi ja maksujen käsittely; saa tilisi sähköpostiosoitteen ja ostotunnisteen, tilausprosessissa syötetyt tiedot ja teknisistä syistä IP-osoitteesi.</li>
@@ -139,7 +139,7 @@
     <p><strong>Työntekijäluettelo.</strong> Jos poistat työntekijän, merkintä poistetaan työntekijäluettelosta (nimi, työtehtävä, sähköpostiosoite, puhelinnumero, työsuhteen alkamispäivä ja valittu kieli, jos ne on annettu). Jo laaditut todisteet säilyvät, mukaan lukien nimi, allekirjoitus, tulos, ajankohta, opastuksen antajan nimi, laitetiedot, opastuksen kieli ja käännöksen tarkistearvo. Ne poistetaan, kun poistat tilin.</p>
     <p><strong>Käännökset</strong> poistetaan opastuksen tai tilin mukana, myös aiempien tekstiversioiden käännökset.</p>
     <p><strong>Puhelimessa.</strong> Allekirjoitetut todisteet, joita ei ole vielä siirretty (esimerkiksi verkkoyhteyden puuttuessa), pysyvät puhelimessa nimineen, allekirjoituksineen ja kielitietoineen, kunnes ne on siirretty, myös uloskirjautumisen jälkeen. Jos poistat tilin sovelluksessa, ne poistetaan myös tästä puhelimesta.</p>
-    <p><strong>Tekoälykutsujen laskurit.</strong> Laskuri poistetaan ajanjakson päätyttyä, viimeistään 30 päivän kuluttua. Tätä muutosta (joulukuu 2026) edeltävät vanhemmat laskurit sisältävät vain lukumäärän ja ajankohdan. Ne poistetaan, kun tekoälytoimintoa käytetään uudelleen ja ajanjakso on sen jälkeen päättynyt, muussa tapauksessa palvelimen myöhemmän muutoksen yhteydessä.</p>
+    <p><strong>Tekoälykutsujen laskurit.</strong> Laskuri poistetaan ajanjakson päätyttyä, viimeistään 30 päivän kuluttua. Tätä muutosta (joulukuu 2026) edeltävät vanhemmat laskurit sisältävät vain lukumäärän ja ajankohdan. Ne poistetaan palvelimen myöhemmän muutoksen yhteydessä.</p>
     <p><strong>Varmuuskopiot</strong> korvataan uusilla viimeistään 30 päivän kuluttua.</p>
 
     <h2>7. Oikeutesi</h2>

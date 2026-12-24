@@ -66,7 +66,7 @@
   <div class="wrap" role="main">
         <p class="translation" role="note">Dette er en oversettelse fra tysk. <a href="/datenschutz.html" hreflang="de">Åpne den tyske versjonen</a></p>
 <h1>Personvernerklæring</h1>
-    <p class="muted">Sist oppdatert: 24.12.2026 · Gjelder appen «SchutzDex» og dette nettstedet.</p>
+    <p class="muted">Sist oppdatert: 25.12.2026 · Gjelder appen «SchutzDex» og dette nettstedet.</p>
     <div class="note"><strong>Hva som er endret (23.12.2026):</strong> I en kommende appversjon kan SchutzDex også vise sikkerhetsgjennomganger på de ansattes språk. Nytt i den forbindelse er den frivillige opplysningen om språk; teksten i gjennomgangen oversettes av Anthropic Claude (punkt 3 og 4). Dessuten står det nå mer nøyaktig hva som lagres, og hvor lenge (punkt 6).</div>
 
 
@@ -89,7 +89,7 @@
       <tr><td>Språk for gjennomgangen per ansatt (frivillig opplysning fra bedriften; uten opplysning tysk). Det gjelder bare språket i gjennomgangen, ikke opprinnelse eller statsborgerskap.</td><td>Vise gjennomgangen på dette språket i tillegg til den tyske teksten</td><td>Behandling på oppdrag; bedriften avgjør om opplysningen oppgis</td></tr>
       <tr><td>Dokumentasjon av gjennomganger: navn, testresultat, tidsstempel, digital underskrift (bilde), navn på den som holder gjennomgangen, enhetsopplysninger (operativsystem og versjon), språk for gjennomgangen og kontrollverdi (hash) for oversettelsen som ble vist</td><td>Etterprøvbar dokumentasjon av at pliktene følges</td><td>Artikkel 6 nr. 1 bokstav c GDPR dersom bedriften er rettslig forpliktet til det, ellers bokstav f (berettiget interesse i sikkert arbeid og i å dokumentere gjennomgangene); behandling på oppdrag</td></tr>
       <tr><td>Oversatte gjennomganger: tittel, tekst, spørsmål og svar, språk, KI-modell, tidspunkt, kontrollverdi for den tyske teksten; ikke knyttet til enkelte ansatte</td><td>Gjenbruk: Hver gjennomgang oversettes bare én gang per språk og tekstversjon</td><td>Behandling på oppdrag</td></tr>
-      <tr><td>Antall KI-kall per konto eller IP-adresse (per minutt og dag, for oversettelser over 30 dager) og samlet antall oversettelser; uten innhold</td><td>Begrensning av kostnadene, beskyttelse mot misbruk</td><td>Artikkel 6 nr. 1 bokstav f GDPR</td></tr>
+      <tr><td>Antall KI-kall per konto eller IP-adresse (per minutt, dag og 7 dager, for oversettelser over 30 dager), samlet antall KI-kall og samlet antall oversettelser; uten innhold</td><td>Begrensning av kostnadene, beskyttelse mot misbruk</td><td>Artikkel 6 nr. 1 bokstav f GDPR</td></tr>
       <tr><td>Betalings-/abonnementsstatus (via RevenueCat, Apple/Google, ved kjøp i nettleseren Paddle)</td><td>Administrasjon av betalte abonnementer</td><td>Artikkel 6 nr. 1 bokstav b GDPR</td></tr>
       <tr><td>Tekniske bruks- og feilopplysninger</td><td>Drift, sikkerhet, feilretting</td><td>Artikkel 6 nr. 1 bokstav f GDPR</td></tr>
     </table>
@@ -121,7 +121,7 @@
     <h2>5. Databehandlere og mottakere</h2>
     <ul>
       <li><strong>Supabase</strong> (Supabase Pte. Ltd., Singapore; database, autentisering) — hosting i EU-regionen; EUs standard personvernbestemmelser.</li>
-      <li><strong>Cloudflare</strong> (Cloudflare, Inc., USA; KI-proxy / worker) — KI-grensesnitt i det globale nettverket, innholdet lagres ikke, bare antall kall telles; EUs standard personvernbestemmelser.</li>
+      <li><strong>Cloudflare</strong> (Cloudflare, Inc., USA; KI-proxy / worker) — KI-grensesnitt i det globale nettverket, innholdet lagres ikke, bare antall kall telles; feilmeldinger fra serveren lagres i høyst 7 dager, uten IP-adresse og uten innhold; EUs standard personvernbestemmelser.</li>
       <li><strong>Anthropic</strong> (Anthropic PBC, USA; KI-modellen Claude) — omfang og lagringstid, se punkt 4, uten navn, kontaktopplysninger, underskrifter og testresultater fra listen din over ansatte og dokumentasjonen din; EUs standard personvernbestemmelser.</li>
       <li><strong>RevenueCat</strong> (RevenueCat, Inc., USA; kjøpsstatus med pseudonym identifikator, ved kjøp i nettleseren også e-postadressen til kontoen din; EUs standard personvernbestemmelser) samt <strong>Apple</strong> / <strong>Google</strong> — håndtering av abonnementer og betalinger via appbutikkene. Når appen åpnes, kobler den seg til RevenueCat, også uten abonnement og uten innlogging. Av tekniske årsaker overføres da enhetens IP-adresse. RevenueCat utleder landet fra den og lagrer ifølge egne opplysninger ikke IP-adressen. RevenueCat samler ikke inn nøyaktig posisjon. Vi ser også landet i statistikken vår hos RevenueCat. Rettslig grunnlag: artikkel 6 nr. 1 bokstav b GDPR (administrere abonnementet) og artikkel 6 nr. 1 bokstav f GDPR (å se om det finnes et abonnement, og statistikk).</li>
       <li><strong>Paddle</strong> (Paddle.com Market Limited, Storbritannia; selvstendig behandlingsansvarlig; EU-kommisjonens beslutning om tilstrekkelig beskyttelsesnivå) — bare ved kjøp i nettleseren: selger, bestillingsprosess og betalingshåndtering; mottar e-postadressen og kjøpsidentifikatoren til kontoen din, dataene som legges inn i bestillingsprosessen, og av tekniske årsaker IP-adressen din.</li>
@@ -139,7 +139,7 @@
     <p><strong>Liste over ansatte.</strong> Hvis du sletter en ansatt, fjernes oppføringen fra listen over ansatte (navn, arbeidsoppgave, e-postadresse, telefonnummer, ansettelsesdato og valgt språk, dersom det er oppgitt). Dokumentasjon som allerede er laget, beholdes, med navn, underskrift, resultat, tidspunkt, navn på den som holdt gjennomgangen, enhetsopplysninger, språk for gjennomgangen og kontrollverdi for oversettelsen. Den slettes når du sletter kontoen.</p>
     <p><strong>Oversettelser</strong> slettes sammen med gjennomgangen eller kontoen, også oversettelser av tidligere tekstversjoner.</p>
     <p><strong>På telefonen.</strong> Underskrevet dokumentasjon som ennå ikke er overført (for eksempel fordi det ikke er nett), blir liggende på telefonen med navn, underskrift og språk til den er overført, også etter utlogging. Hvis du sletter kontoen i appen, slettes den også på denne telefonen.</p>
-    <p><strong>Tellere for KI-kall.</strong> Telleren slettes når perioden er utløpt, senest etter 30 dager. Eldre tellere fra tiden før denne endringen (desember 2026) inneholder bare et antall og et tidspunkt. De slettes når KI-funksjonen brukes på nytt og perioden deretter er utløpt, ellers ved en senere endring av serveren.</p>
+    <p><strong>Tellere for KI-kall.</strong> Telleren slettes når perioden er utløpt, senest etter 30 dager. Eldre tellere fra tiden før denne endringen (desember 2026) inneholder bare et antall og et tidspunkt. De slettes ved en senere endring av serveren.</p>
     <p><strong>Sikkerhetskopier</strong> overskrives senest etter 30 dager.</p>
 
     <h2>7. Dine rettigheter</h2>

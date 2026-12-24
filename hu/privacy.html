@@ -66,7 +66,7 @@
   <div class="wrap" role="main">
         <p class="translation" role="note">Ez német nyelvről készült fordítás. <a href="/datenschutz.html" hreflang="de">A német változat megnyitása</a></p>
 <h1>Adatvédelmi tájékoztató</h1>
-    <p class="muted">Utolsó frissítés: 2026. 12. 24. · A „SchutzDex” appra és erre a weboldalra vonatkozik.</p>
+    <p class="muted">Utolsó frissítés: 2026. 12. 25. · A „SchutzDex” appra és erre a weboldalra vonatkozik.</p>
     <div class="note"><strong>Mi változott (2026. 12. 23.):</strong> a SchutzDex az app egyik következő verziójában a munkavédelmi oktatásokat a munkavállalók nyelvén is meg tudja majd jeleníteni. Ehhez új elem a nyelv önkéntes megadása; az oktatás szövegét az Anthropic Claude fordítja (3. és 4. szakasz). Emellett most pontosabban leírjuk, hogy mi mennyi ideig marad tárolva (6. szakasz).</div>
 
 
@@ -89,7 +89,7 @@
       <tr><td>Az oktatás nyelve munkavállalónként (a cég önkéntes megadása; megadás nélkül német). Ez kizárólag az oktatás nyelvét jelenti, nem a származást vagy az állampolgárságot.</td><td>Az oktatás megjelenítése ezen a nyelven, a német szöveg mellett</td><td>Adatfeldolgozás megbízásból; a cég dönti el, hogy megadja-e</td></tr>
       <tr><td>Oktatási igazolások: név, az ellenőrzés eredménye, időbélyeg, digitális aláírás (kép), az oktatást tartó személy neve, készülékadatok (operációs rendszer és verzió), az oktatás nyelve és a megjelenített fordítás ellenőrző értéke (hash)</td><td>A megfelelés nyomon követhető igazolása</td><td>A GDPR 6. cikk (1) bekezdés c) pontja, ha a céget erre jogszabály kötelezi, egyébként f) pontja (a biztonságos munkavégzéshez és az oktatások igazolásához fűződő jogos érdek); adatfeldolgozás megbízásból</td></tr>
       <tr><td>Lefordított oktatások: cím, szöveg, kérdések és válaszok, nyelv, MI-modell, időpont, a német szöveg ellenőrző értéke; nincs egyes munkavállalókhoz kapcsolva</td><td>Újrafelhasználás: minden oktatást nyelvenként és szövegváltozatonként csak egyszer fordítunk le</td><td>Adatfeldolgozás megbízásból</td></tr>
-      <tr><td>Az MI-hívások száma fiókonként, illetve IP-címenként (percenként és naponta, fordításoknál 30 napra) és a fordítások összes száma; tartalom nélkül</td><td>A költségek korlátozása, védelem a visszaélésekkel szemben</td><td>A GDPR 6. cikk (1) bekezdés f) pontja</td></tr>
+      <tr><td>Az MI-hívások száma fiókonként, illetve IP-címenként (percenként, naponta és 7 napra, fordításoknál 30 napra), az MI-hívások összes száma és a fordítások összes száma; tartalom nélkül</td><td>A költségek korlátozása, védelem a visszaélésekkel szemben</td><td>A GDPR 6. cikk (1) bekezdés f) pontja</td></tr>
       <tr><td>Fizetési/előfizetési állapot (a RevenueCat, az Apple/Google, böngészős vásárlásnál a Paddle útján)</td><td>A fizetős előfizetések kezelése</td><td>A GDPR 6. cikk (1) bekezdés b) pontja</td></tr>
       <tr><td>Műszaki használati és hibaadatok</td><td>Működés, biztonság, hibaelhárítás</td><td>A GDPR 6. cikk (1) bekezdés f) pontja</td></tr>
     </table>
@@ -121,7 +121,7 @@
     <h2>5. Adatfeldolgozók és címzettek</h2>
     <ul>
       <li><strong>Supabase</strong> (Supabase Pte. Ltd., Szingapúr; adatbázis, hitelesítés) — tárhely az EU-régióban; uniós általános adatvédelmi kikötések.</li>
-      <li><strong>Cloudflare</strong> (Cloudflare, Inc., USA; MI-proxy / worker) — MI-interfész a globális hálózatban, a tartalmak tárolása nélkül, csak a hívások számlálása; uniós általános adatvédelmi kikötések.</li>
+      <li><strong>Cloudflare</strong> (Cloudflare, Inc., USA; MI-proxy / worker) — MI-interfész a globális hálózatban, a tartalmak tárolása nélkül, csak a hívások számlálása; a szerver hibaüzeneteit legfeljebb 7 napig tároljuk, IP-cím és tartalom nélkül; uniós általános adatvédelmi kikötések.</li>
       <li><strong>Anthropic</strong> (Anthropic PBC, USA; Claude MI-modell) — a terjedelmet és a tárolási időt lásd a 4. szakaszban, a munkavállalói listájából és az igazolásaiból származó nevek, elérhetőségek, aláírások és teszteredmények nélkül; uniós általános adatvédelmi kikötések.</li>
       <li><strong>RevenueCat</strong> (RevenueCat, Inc., USA; vásárlási állapot pszeudonim azonosítóval, böngészőben történő vásárláskor ezenkívül fiókja e-mail-címe; uniós általános adatvédelmi kikötések), valamint <strong>Apple</strong> / <strong>Google</strong> — az előfizetések és fizetések lebonyolítása az alkalmazásáruházakon keresztül. Megnyitáskor az app kapcsolódik a RevenueCathez, előfizetés és bejelentkezés nélkül is. Ennek során technikai okokból továbbítja az eszköz IP-címét. A RevenueCat ebből állapítja meg az országot, és saját közlése szerint nem tárolja az IP-címet. Pontos helyadatot a RevenueCat nem gyűjt. Az országot a RevenueCatnél vezetett statisztikáinkban is látjuk. Jogalap: a GDPR 6. cikk (1) bekezdés b) pontja (az előfizetés kezelése) és a GDPR 6. cikk (1) bekezdés f) pontja (annak megállapítása, hogy van-e előfizetés, valamint statisztika).</li>
       <li><strong>Paddle</strong> (Paddle.com Market Limited, Egyesült Királyság; önálló adatkezelő; az Európai Bizottság megfelelőségi határozata) — csak böngészőben történő vásárlás esetén: eladó, rendelési folyamat és a fizetés lebonyolítása; megkapja fiókja e-mail-címét és vásárlási azonosítóját, a rendelési folyamat során megadott adatokat és technikai okokból az Ön IP-címét.</li>
@@ -139,7 +139,7 @@
     <p><strong>Munkavállalói lista.</strong> Ha töröl egy munkavállalót, a bejegyzés törlődik a munkavállalói listából (név, munkakör, e-mail-cím, telefonszám, a belépés dátuma és a kiválasztott nyelv, amennyiben megadták). A már elkészült igazolások megmaradnak a névvel, az aláírással, az eredménnyel, az időponttal, az oktatást tartó személy nevével, a készülékadatokkal, az oktatás nyelvével és a fordítás ellenőrző értékével együtt. Akkor törlődnek, amikor Ön törli a fiókot.</p>
     <p><strong>A fordítások</strong> az oktatással vagy a fiókkal együtt törlődnek, a korábbi szövegváltozatok fordításai is.</p>
     <p><strong>A telefonon.</strong> Az aláírt, de még nem továbbított igazolások (például hálózat hiányában) a névvel, az aláírással és a nyelvvel együtt a telefonon maradnak, amíg a továbbításuk meg nem történik, kijelentkezés után is. Ha a fiókot az appban törli, azok erről a telefonról is törlődnek.</p>
-    <p><strong>Az MI-hívások számlálói.</strong> A számlálót az időszak lejárta után, legkésőbb 30 nap elteltével töröljük. Az e változtatás előtti időből (2026. december) származó régebbi számlálók csak egy darabszámot és egy időpontot tartalmaznak. Akkor törlődnek, ha az MI-funkciót újra használják, és az időszak ezt követően lejár, egyébként a szerver egy későbbi módosításakor.</p>
+    <p><strong>Az MI-hívások számlálói.</strong> A számlálót az időszak lejárta után, legkésőbb 30 nap elteltével töröljük. Az e változtatás előtti időből (2026. december) származó régebbi számlálók csak egy darabszámot és egy időpontot tartalmaznak. A szerver egy későbbi módosításakor töröljük őket.</p>
     <p><strong>A biztonsági másolatokat</strong> legkésőbb 30 nap elteltével felülírjuk.</p>
 
     <h2>7. Az Ön jogai</h2>

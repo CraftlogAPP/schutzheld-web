@@ -66,7 +66,7 @@
   <div class="wrap" role="main">
         <p class="translation" role="note">Toto je překlad z němčiny. <a href="/datenschutz.html" hreflang="de">Otevřít německé znění</a></p>
 <h1>Zásady ochrany osobních údajů</h1>
-    <p class="muted">Stav k: 24. 12. 2026 · Platí pro aplikaci „SchutzDex“ a tyto webové stránky.</p>
+    <p class="muted">Stav k: 25. 12. 2026 · Platí pro aplikaci „SchutzDex“ a tyto webové stránky.</p>
     <div class="note"><strong>Co se změnilo (23. 12. 2026):</strong> SchutzDex bude v některé z příštích verzí aplikace umět zobrazit školení navíc v jazyce zaměstnanců. Nový je kvůli tomu dobrovolný údaj o jazyce; text školení překládá Anthropic Claude (oddíly 3 a 4). Kromě toho je nyní přesněji uvedeno, co a jak dlouho zůstává uloženo (oddíl 6).</div>
 
 
@@ -89,7 +89,7 @@
       <tr><td>Jazyk školení u každého zaměstnance (dobrovolný údaj firmy; bez údaje němčina). Jde pouze o jazyk školení, nikoli o původ nebo státní příslušnost.</td><td>Zobrazení školení v tomto jazyce navíc k německému textu</td><td>Zpracování z pověření; o tom, zda údaj uvede, rozhoduje firma</td></tr>
       <tr><td>Doklady o školení: jméno, výsledek testu, časový údaj, digitální podpis (obrázek), jméno školicí osoby, informace o zařízení (operační systém a verze), jazyk školení a kontrolní hodnota (hash) zobrazeného překladu</td><td>Dohledatelný doklad o plnění povinností</td><td>Čl. 6 odst. 1 písm. c) GDPR, pokud to firmě ukládá zákon, jinak písm. f) (oprávněný zájem na bezpečné práci a na doložení školení); zpracování z pověření</td></tr>
       <tr><td>Přeložená školení: název, text, otázky a odpovědi, jazyk, model AI, čas, kontrolní hodnota německého textu; bez propojení s jednotlivými zaměstnanci</td><td>Opakované použití: každé školení se pro daný jazyk a verzi textu překládá pouze jednou</td><td>Zpracování z pověření</td></tr>
-      <tr><td>Počet volání AI na účet, resp. IP adresu (za minutu a den, u překladů za 30 dní) a celkový počet překladů; bez obsahu</td><td>Omezení nákladů, ochrana před zneužitím</td><td>Čl. 6 odst. 1 písm. f) GDPR</td></tr>
+      <tr><td>Počet volání AI na účet, resp. IP adresu (za minutu, den a 7 dní, u překladů za 30 dní), celkový počet volání AI a celkový počet překladů; bez obsahu</td><td>Omezení nákladů, ochrana před zneužitím</td><td>Čl. 6 odst. 1 písm. f) GDPR</td></tr>
       <tr><td>Stav platby/předplatného (přes RevenueCat, Apple/Google, při nákupu v prohlížeči Paddle)</td><td>Správa placených předplatných</td><td>Čl. 6 odst. 1 písm. b) GDPR</td></tr>
       <tr><td>Technické údaje o používání a chybách</td><td>Provoz, bezpečnost, odstraňování chyb</td><td>Čl. 6 odst. 1 písm. f) GDPR</td></tr>
     </table>
@@ -121,7 +121,7 @@
     <h2>5. Zpracovatelé a příjemci</h2>
     <ul>
       <li><strong>Supabase</strong> (Supabase Pte. Ltd., Singapur; databáze, přihlašování) – hosting v regionu EU; standardní smluvní doložky EU.</li>
-      <li><strong>Cloudflare</strong> (Cloudflare, Inc., USA; proxy pro AI / worker) – rozhraní AI v globální síti, obsah se neukládá, pouze se počítají volání; standardní smluvní doložky EU.</li>
+      <li><strong>Cloudflare</strong> (Cloudflare, Inc., USA; proxy pro AI / worker) – rozhraní AI v globální síti, obsah se neukládá, pouze se počítají volání; chybová hlášení serveru se uchovávají nejvýše 7 dní, bez IP adresy a bez obsahu; standardní smluvní doložky EU.</li>
       <li><strong>Anthropic</strong> (Anthropic PBC, USA; model AI Claude) – rozsah a doba uložení viz oddíl 4, bez jmen, kontaktních údajů, podpisů a výsledků testů z vašeho seznamu zaměstnanců a z vašich dokladů; standardní smluvní doložky EU.</li>
       <li><strong>RevenueCat</strong> (RevenueCat, Inc., USA; stav nákupu s pseudonymním identifikátorem, při nákupu v prohlížeči navíc e-mailová adresa vašeho účtu; standardní smluvní doložky EU) a <strong>Apple</strong> / <strong>Google</strong> – vyřízení předplatných a plateb přes obchody s aplikacemi. Při otevření se aplikace připojí k RevenueCat, i bez předplatného a bez přihlášení. Z technických důvodů se přitom přenáší IP adresa zařízení. RevenueCat z ní odvozuje zemi a podle vlastních údajů IP adresu neukládá. Přesnou polohu RevenueCat nezjišťuje. Zemi vidíme také ve svých statistikách v RevenueCat. Právní základ: čl. 6 odst. 1 písm. b) GDPR (správa předplatného) a čl. 6 odst. 1 písm. f) GDPR (zjištění, zda existuje předplatné, a statistiky).</li>
       <li><strong>Paddle</strong> (Paddle.com Market Limited, Spojené království; samostatný správce; rozhodnutí Evropské komise o odpovídající ochraně) – pouze při nákupu v prohlížeči: prodejce, objednávkový proces a zpracování plateb; obdrží e-mailovou adresu a identifikátor nákupu vašeho účtu, údaje zadané v objednávkovém procesu a z technických důvodů vaši IP adresu.</li>
@@ -139,7 +139,7 @@
     <p><strong>Seznam zaměstnanců.</strong> Smažete-li zaměstnance, záznam se odstraní ze seznamu zaměstnanců (jméno, pracovní činnost, e-mailová adresa, telefonní číslo, datum nástupu a zvolený jazyk, pokud byly uvedeny). Již vytvořené doklady zůstávají zachovány, a to se jménem, podpisem, výsledkem, časem, jménem školicí osoby, informacemi o zařízení, jazykem školení a kontrolní hodnotou překladu. Smažou se, když smažete účet.</p>
     <p><strong>Překlady</strong> se mažou společně se školením nebo s účtem, a to i překlady dřívějších verzí textu.</p>
     <p><strong>V telefonu.</strong> Podepsané doklady, které ještě nebyly přeneseny (například kvůli chybějícímu připojení), zůstávají v telefonu se jménem, podpisem a jazykem, dokud se nepřenesou, a to i po odhlášení. Smažete-li účet v aplikaci, smažou se i v tomto telefonu.</p>
-    <p><strong>Počítadla volání AI.</strong> Počítadlo se smaže po uplynutí daného období, nejpozději po 30 dnech. Starší počítadla z doby před touto změnou (prosinec 2026) obsahují pouze počet a časový údaj. Smažou se, když se funkce AI znovu použije a období poté uplyne, jinak při pozdější úpravě serveru.</p>
+    <p><strong>Počítadla volání AI.</strong> Počítadlo se smaže po uplynutí daného období, nejpozději po 30 dnech. Starší počítadla z doby před touto změnou (prosinec 2026) obsahují pouze počet a časový údaj. Smažou se při pozdější úpravě serveru.</p>
     <p><strong>Záložní kopie</strong> se přepíší nejpozději po 30 dnech.</p>
 
     <h2>7. Vaše práva</h2>

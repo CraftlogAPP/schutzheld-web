@@ -66,7 +66,7 @@
   <div class="wrap" role="main">
         <p class="translation" role="note">Dette er en oversættelse fra tysk. <a href="/datenschutz.html" hreflang="de">Åbn den tyske version</a></p>
 <h1>Privatlivspolitik</h1>
-    <p class="muted">Senest opdateret: 24.12.2026 · Gælder for appen »SchutzDex« og dette websted.</p>
+    <p class="muted">Senest opdateret: 25.12.2026 · Gælder for appen »SchutzDex« og dette websted.</p>
     <div class="note"><strong>Hvad der er ændret (23.12.2026):</strong> I en kommende appversion kan SchutzDex også vise sikkerhedsinstruktioner på medarbejdernes sprog. Nyt er i den forbindelse den frivillige angivelse af sprog; instruktionens tekst oversættes af Anthropic Claude (afsnit 3 og 4). Desuden står der nu mere præcist, hvad der gemmes, og hvor længe (afsnit 6).</div>
 
 
@@ -89,7 +89,7 @@
       <tr><td>Instruktionens sprog pr. medarbejder (frivillig angivelse fra virksomheden; uden angivelse tysk). Der menes kun instruktionens sprog, ikke oprindelse eller statsborgerskab.</td><td>Visning af instruktionen på dette sprog ud over den tyske tekst</td><td>Behandling efter instruks; virksomheden afgør, om sproget angives</td></tr>
       <tr><td>Dokumentation af instruktioner: navn, testresultat, tidsstempel, digital underskrift (billede), navn på den person, der giver instruktionen, enhedsoplysninger (styresystem og version), instruktionens sprog og kontrolværdi (hash) for den viste oversættelse</td><td>Efterprøvelig dokumentation for, at pligterne overholdes</td><td>Artikel 6, stk. 1, litra c, GDPR, hvis virksomheden er retligt forpligtet til det, ellers litra f (legitim interesse i sikkert arbejde og i at dokumentere instruktionerne); behandling efter instruks</td></tr>
       <tr><td>Oversatte instruktioner: titel, tekst, spørgsmål og svar, sprog, AI-model, tidspunkt, kontrolværdi for den tyske tekst; ikke knyttet til enkelte medarbejdere</td><td>Genbrug: Hver instruktion oversættes kun én gang pr. sprog og tekstversion</td><td>Behandling efter instruks</td></tr>
-      <tr><td>Antal AI-kald pr. konto eller IP-adresse (pr. minut og dag, ved oversættelser over 30 dage) og samlet antal oversættelser; uden indhold</td><td>Begrænsning af omkostningerne, beskyttelse mod misbrug</td><td>Artikel 6, stk. 1, litra f, GDPR</td></tr>
+      <tr><td>Antal AI-kald pr. konto eller IP-adresse (pr. minut, dag og 7 dage, ved oversættelser over 30 dage), samlet antal AI-kald og samlet antal oversættelser; uden indhold</td><td>Begrænsning af omkostningerne, beskyttelse mod misbrug</td><td>Artikel 6, stk. 1, litra f, GDPR</td></tr>
       <tr><td>Betalings-/abonnementsstatus (via RevenueCat, Apple/Google, ved køb i browseren Paddle)</td><td>Administration af betalte abonnementer</td><td>Artikel 6, stk. 1, litra b, GDPR</td></tr>
       <tr><td>Tekniske brugs- og fejloplysninger</td><td>Drift, sikkerhed, fejlretning</td><td>Artikel 6, stk. 1, litra f, GDPR</td></tr>
     </table>
@@ -121,7 +121,7 @@
     <h2>5. Databehandlere &amp; modtagere</h2>
     <ul>
       <li><strong>Supabase</strong> (Supabase Pte. Ltd., Singapore; database, godkendelse) — hosting i EU-regionen; EU’s standardkontraktbestemmelser.</li>
-      <li><strong>Cloudflare</strong> (Cloudflare, Inc., USA; AI-proxy / worker) — AI-grænseflade i det globale netværk, indholdet gemmes ikke, kun antallet af kald tælles; EU’s standardkontraktbestemmelser.</li>
+      <li><strong>Cloudflare</strong> (Cloudflare, Inc., USA; AI-proxy / worker) — AI-grænseflade i det globale netværk, indholdet gemmes ikke, kun antallet af kald tælles; fejlmeddelelser fra serveren gemmes i højst 7 dage, uden IP-adresse og uden indhold; EU’s standardkontraktbestemmelser.</li>
       <li><strong>Anthropic</strong> (Anthropic PBC, USA; AI-modellen Claude) — omfang og opbevaringstid, se afsnit 4, uden navne, kontaktoplysninger, underskrifter og testresultater fra din medarbejderliste og din dokumentation; EU’s standardkontraktbestemmelser.</li>
       <li><strong>RevenueCat</strong> (RevenueCat, Inc., USA; købsstatus med pseudonym identifikator, ved køb i browseren også din kontos e-mailadresse; EU’s standardkontraktbestemmelser) samt <strong>Apple</strong> / <strong>Google</strong> — håndtering af abonnementer og betalinger via appbutikkerne. Når appen åbnes, opretter den forbindelse til RevenueCat, også uden abonnement og uden login. Af tekniske årsager overføres enhedens IP-adresse. RevenueCat udleder landet af den og gemmer ifølge egne oplysninger ikke IP-adressen. RevenueCat indsamler ikke nogen præcis placering. Vi ser også landet i vores statistik hos RevenueCat. Retsgrundlag: artikel 6, stk. 1, litra b, GDPR (administration af abonnementet) og artikel 6, stk. 1, litra f, GDPR (at se, om der er et abonnement, og statistik).</li>
       <li><strong>Paddle</strong> (Paddle.com Market Limited, Storbritannien; selvstændig dataansvarlig; EU-Kommissionens afgørelse om tilstrækkeligheden af beskyttelsesniveauet) — kun ved køb i browseren: sælger, bestillingsforløb og betalingshåndtering; modtager din kontos e-mailadresse og købsidentifikator, de data, der indtastes i bestillingsforløbet, og af tekniske årsager din IP-adresse.</li>
@@ -139,7 +139,7 @@
     <p><strong>Medarbejderliste.</strong> Hvis du sletter en medarbejder, fjernes posten fra medarbejderlisten (navn, arbejdsopgave, e-mailadresse, telefonnummer, ansættelsesdato og valgt sprog, hvis de er angivet). Dokumentation, der allerede er oprettet, bevares med navn, underskrift, resultat, tidspunkt, navn på den person, der gav instruktionen, enhedsoplysninger, instruktionens sprog og oversættelsens kontrolværdi. Den slettes, når du sletter kontoen.</p>
     <p><strong>Oversættelser</strong> slettes sammen med instruktionen eller kontoen, også oversættelser af tidligere tekstversioner.</p>
     <p><strong>På telefonen.</strong> Underskrevet dokumentation, der endnu ikke er overført (for eksempel fordi der ikke er netværk), bliver liggende på telefonen med navn, underskrift og sprog, indtil den er overført, også efter logud. Hvis du sletter kontoen i appen, slettes den også på denne telefon.</p>
-    <p><strong>Tællere for AI-kald.</strong> Tælleren slettes, når perioden er udløbet, senest efter 30 dage. Ældre tællere fra tiden før denne ændring (december 2026) indeholder kun et antal og et tidspunkt. De slettes, når AI-funktionen bruges igen, og perioden derefter er udløbet, ellers ved en senere ændring af serveren.</p>
+    <p><strong>Tællere for AI-kald.</strong> Tælleren slettes, når perioden er udløbet, senest efter 30 dage. Ældre tællere fra tiden før denne ændring (december 2026) indeholder kun et antal og et tidspunkt. De slettes ved en senere ændring af serveren.</p>
     <p><strong>Sikkerhedskopier</strong> overskrives senest efter 30 dage.</p>
 
     <h2>7. Dine rettigheder</h2>
