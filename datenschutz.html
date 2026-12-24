@@ -39,6 +39,7 @@
     table { width: 100%; border-collapse: collapse; margin: 8px 0 4px; font-size: 14px; }
     td, th { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
     th { background: var(--surface); }
+    @media (max-width: 640px) { table, thead, tbody { display: block; } table { border: 1px solid var(--border); } tr { display: grid; grid-template-columns: 1fr 1fr; } td, th { border: 0; min-width: 0; overflow-wrap: break-word; } tr > :first-child { grid-column: 1 / -1; font-weight: 600; background: var(--surface); } tr > :last-child { border-left: 1px solid var(--border); } tr + tr > :first-child, tr > :not(:first-child) { border-top: 1px solid var(--border); } }
     .back { display: inline-block; margin-top: 32px; }
   </style>
   <!-- dxu:start --><link rel="preload" href="/assets/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin /><link rel="stylesheet" href="/assets/seiten.css?v=2112a" /><script src="/assets/seiten.js?v=2112a" data-inhalt="Auf dieser Seite" defer></script><!-- dxu:ende -->
