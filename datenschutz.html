@@ -60,7 +60,8 @@
   <div class="wrap" role="main">
 <!-- sprachen:start --><style>nav.langs { margin: 0 0 6px; display: flex; flex-wrap: wrap; gap: 0 14px; font-size: 13.5px; } nav.langs :is(a, span) { padding: 6px 0; } nav.langs [aria-current] { color: var(--tinte); font-weight: 600; }</style><nav class="langs" aria-label="Sprache"><span lang="de" aria-current="page">Deutsch</span><a href="/en/privacy.html" hreflang="en" lang="en">English</a><a href="/fr/privacy.html" hreflang="fr" lang="fr">Français</a><a href="/it/privacy.html" hreflang="it" lang="it">Italiano</a><a href="/nl/privacy.html" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/privacy.html" hreflang="pl" lang="pl">Polski</a><a href="/cs/privacy.html" hreflang="cs" lang="cs">Čeština</a><a href="/hu/privacy.html" hreflang="hu" lang="hu">Magyar</a><a href="/ro/privacy.html" hreflang="ro" lang="ro">Română</a><a href="/bg/privacy.html" hreflang="bg" lang="bg">Български</a><a href="/fi/privacy.html" hreflang="fi" lang="fi">Suomi</a><a href="/sv/privacy.html" hreflang="sv" lang="sv">Svenska</a><a href="/nb/privacy.html" hreflang="nb" lang="nb">Norsk bokmål</a><a href="/da/privacy.html" hreflang="da" lang="da">Dansk</a><a href="/hr/privacy.html" hreflang="hr" lang="hr">Hrvatski</a><a href="/tr/privacy.html" hreflang="tr" lang="tr">Türkçe</a></nav><!-- sprachen:ende -->
         <h1>Datenschutzerklärung</h1>
-    <p class="muted">Stand: 25.12.2026 · Gilt für die App „SchutzDex" und diese Website.</p>
+    <p class="muted">Stand: 26.12.2026 · Gilt für die App „SchutzDex" und diese Website.</p>
+    <div class="note"><strong>Was sich geändert hat (26.12.2026):</strong> In einer kommenden App-Version können Betriebe Unterweisungen auch in einer anderen Sprache als Deutsch schreiben. Dafür speichern wir, in welcher Sprache der Originaltext geschrieben ist. Beim Erstellen mit KI wird auch die gewünschte Sprache übergeben (Abschnitte 3 und 4).</div>
     <div class="note"><strong>Was sich geändert hat (23.12.2026):</strong> SchutzDex kann Unterweisungen in einer kommenden App-Version
       zusätzlich in der Sprache der Mitarbeitenden anzeigen. Neu ist dafür die freiwillige Angabe der Sprache; den Text der Unterweisung
       übersetzt Anthropic Claude (Abschnitte 3 und 4). Außerdem steht jetzt genauer da, was wie lange gespeichert bleibt (Abschnitt 6).</div>
@@ -92,9 +93,9 @@
       <tr><td>Konto: E-Mail, ggf. Name (über Supabase Auth / Google Sign-In)</td><td>Registrierung, Login, Vertragsabwicklung</td><td>Art. 6 Abs. 1 lit. b DSGVO</td></tr>
       <tr><td>Betriebsdaten: Firmenname, Branche, Land, Mitarbeiterzahl</td><td>Bereitstellung der App-Funktionen</td><td>Art. 6 Abs. 1 lit. b DSGVO</td></tr>
       <tr><td>Mitarbeiterdaten: Name, Tätigkeit, optional E-Mail/Telefon, Eintrittsdatum</td><td>Zuweisung &amp; Nachweis von Unterweisungen</td><td>Art. 6 Abs. 1 lit. c DSGVO, soweit der Betrieb gesetzlich dazu verpflichtet ist, sonst lit. f (berechtigtes Interesse an sicherer Arbeit und am Nachweis der Unterweisungen); Verarbeitung im Auftrag</td></tr>
-      <tr><td>Sprache der Unterweisung je Mitarbeiter/in (freiwillige Angabe des Betriebs; ohne Angabe Deutsch). Gemeint ist nur die Sprache der Unterweisung, nicht Herkunft oder Staatsangehörigkeit.</td><td>Unterweisung zusätzlich zum deutschen Text in dieser Sprache anzeigen</td><td>Verarbeitung im Auftrag; ob er die Angabe macht, entscheidet der Betrieb</td></tr>
-      <tr><td>Unterweisungs-Nachweise: Name, Prüfergebnis, Zeitstempel, digitale Unterschrift (Bild), Name der unterweisenden Person, Geräteinfo (Betriebssystem und Version), Sprache der Unterweisung und Prüfwert (Hash) der gezeigten Übersetzung</td><td>Nachvollziehbarer Compliance-Nachweis</td><td>Art. 6 Abs. 1 lit. c DSGVO, soweit der Betrieb gesetzlich dazu verpflichtet ist, sonst lit. f (berechtigtes Interesse an sicherer Arbeit und am Nachweis der Unterweisungen); Verarbeitung im Auftrag</td></tr>
-      <tr><td>Übersetzte Unterweisungen: Titel, Text, Fragen und Antworten, Sprache, KI-Modell, Zeitpunkt, Prüfwert des deutschen Textes; nicht mit einzelnen Mitarbeitenden verknüpft</td><td>Wiederverwendung: Jede Unterweisung wird je Sprache und Textfassung nur einmal übersetzt</td><td>Verarbeitung im Auftrag</td></tr>
+      <tr><td>Sprache der Unterweisung je Mitarbeiter/in (freiwillige Angabe des Betriebs; ohne Angabe die Sprache des Originaltextes). Gemeint ist nur die Sprache der Unterweisung, nicht Herkunft oder Staatsangehörigkeit.</td><td>Unterweisung zusätzlich zum Originaltext in dieser Sprache anzeigen</td><td>Verarbeitung im Auftrag; ob er die Angabe macht, entscheidet der Betrieb</td></tr>
+      <tr><td>Unterweisungs-Nachweise: Name, Prüfergebnis, Zeitstempel, digitale Unterschrift (Bild), Name der unterweisenden Person, Geräteinfo (Betriebssystem und Version), Sprache der Unterweisung, Sprache des Originaltextes und Prüfwert (Hash) der gezeigten Übersetzung</td><td>Nachvollziehbarer Compliance-Nachweis</td><td>Art. 6 Abs. 1 lit. c DSGVO, soweit der Betrieb gesetzlich dazu verpflichtet ist, sonst lit. f (berechtigtes Interesse an sicherer Arbeit und am Nachweis der Unterweisungen); Verarbeitung im Auftrag</td></tr>
+      <tr><td>Übersetzte Unterweisungen: Titel, Text, Fragen und Antworten, Sprache, KI-Modell, Zeitpunkt, Prüfwert des Originaltextes; nicht mit einzelnen Mitarbeitenden verknüpft</td><td>Wiederverwendung: Jede Unterweisung wird je Sprache und Textfassung nur einmal übersetzt</td><td>Verarbeitung im Auftrag</td></tr>
       <tr><td>Zahl der KI-Aufrufe je Konto bzw. IP-Adresse (je Minute, Tag und 7 Tage, bei Übersetzungen über 30 Tage), Gesamtzahl der KI-Aufrufe und Gesamtzahl der Übersetzungen; ohne Inhalte</td><td>Begrenzung der Kosten, Schutz vor Missbrauch</td><td>Art. 6 Abs. 1 lit. f DSGVO</td></tr>
       <tr><td>Zahlungs-/Abo-Status (über RevenueCat, Apple/Google, beim Kauf im Browser Paddle)</td><td>Verwaltung kostenpflichtiger Abos</td><td>Art. 6 Abs. 1 lit. b DSGVO</td></tr>
       <tr><td>Technische Nutzungs-/Fehlerdaten</td><td>Betrieb, Sicherheit, Fehlerbehebung</td><td>Art. 6 Abs. 1 lit. f DSGVO</td></tr>
@@ -104,31 +105,30 @@
     <p>
       <strong>Erstellen.</strong> Zum Erstellen von Unterweisungs- und Gefährdungsbeurteilungs-Vorlagen rufen wir über einen eigenen
       Server-Proxy (Cloudflare Worker) das KI-Modell <strong>Anthropic Claude</strong> auf. Dabei werden an die KI
-      Branche, Tätigkeit, Themen, Titel und Land übergeben.
+      Branche, Tätigkeit, Themen, Titel, Land und Sprache übergeben.
       <strong>Namen, Kontaktdaten, Unterschriften und Testergebnisse aus Ihrer Mitarbeiterliste und Ihren Nachweisen werden nicht an die KI übermittelt.</strong>
       Tätigkeit, Themen und Titel können Sie frei eintippen. Schreiben Sie dort keine Namen hinein, wenn Sie nicht möchten,
       dass sie an die KI gehen.
       Die generierten Inhalte sind eine fachliche Hilfestellung und ersetzen keine individuelle Prüfung.
     </p>
     <p>
-      <strong>Übersetzen.</strong> Sie können bei einem Mitarbeiter oder einer Mitarbeiterin eine andere Sprache als Deutsch
-      auswählen, sobald Ihre App-Version diese Funktion enthält. Die Angabe ist freiwillig. Die App zeigt die Unterweisung dann in dieser Sprache und
-      darunter den deutschen Text. Die Übersetzung erstellt ebenfalls Anthropic Claude über unseren Server-Proxy, wenn Sie die
+      <strong>Übersetzen.</strong> Sie können bei einem Mitarbeiter oder einer Mitarbeiterin eine andere Sprache als die des Originaltextes auswählen, sobald Ihre App-Version diese Funktion enthält. Die Angabe ist freiwillig. Die App zeigt die Unterweisung dann in dieser Sprache und
+      darunter den Originaltext, also den Text in der Sprache, in der die Unterweisung geschrieben ist. Die Übersetzung erstellt ebenfalls Anthropic Claude über unseren Server-Proxy, wenn Sie die
       Unterweisung zum ersten Mal in dieser Sprache starten oder vorab laden. Danach wird sie gespeichert und nur dann neu
-      erstellt, wenn sich der deutsche Text ändert.
+      erstellt, wenn sich der Originaltext ändert.
     </p>
     <ul>
       <li><strong>An die KI übermittelt werden:</strong> Titel, Text, Kernpunkte, Fragen und Antwortmöglichkeiten der
-        Unterweisung sowie die Zielsprache.</li>
+        Unterweisung sowie die Sprache des Originaltextes und die Zielsprache.</li>
       <li><strong>Nicht übermittelt werden:</strong> Name, Tätigkeit und E-Mail-Adresse der Mitarbeitenden, Unterschrift,
         Testergebnis und der Name Ihres Betriebs aus Ihrem Profil.</li>
       <li><strong>Bitte beachten:</strong> Steht im Text der Unterweisung selbst ein Name, zum Beispiel der einer Ansprechperson,
         wird er als Teil dieses Textes mit übermittelt. Schreiben Sie dort keine Namen hinein, wenn Sie das nicht möchten.</li>
-      <li><strong>Sprachen:</strong> Bulgarisch, Dänisch, Englisch, Finnisch, Französisch, Italienisch, Kroatisch, Niederländisch,
+      <li><strong>Sprachen:</strong> Bulgarisch, Dänisch, Deutsch, Englisch, Finnisch, Französisch, Italienisch, Kroatisch, Niederländisch,
         Norwegisch, Polnisch, Rumänisch, Schwedisch, Tschechisch, Türkisch und Ungarisch.</li>
     </ul>
     <p>
-      Die Übersetzung entsteht automatisch, es gilt der deutsche Text. Eine Kopie liegt auch auf dem Handy, damit die
+      Die Übersetzung entsteht automatisch, es gilt der Originaltext. Eine Kopie liegt auch auf dem Handy, damit die
       Unterweisung ohne Netz möglich ist; beim Abmelden wird sie dort gelöscht.
     </p>
     <p>
@@ -202,8 +202,7 @@
     <p>
       <strong>Mitarbeiterliste.</strong> Löschen Sie einen Mitarbeiter oder eine Mitarbeiterin, wird der Eintrag aus der Mitarbeiterliste
       gelöscht (Name, Tätigkeit, E-Mail-Adresse, Telefonnummer, Eintrittsdatum und gewählte Sprache, soweit angegeben). Bereits erstellte
-      Nachweise bleiben erhalten, mit Name, Unterschrift, Ergebnis, Zeitpunkt, Name der unterweisenden Person, Geräteinfo, Sprache der
-      Unterweisung und Prüfwert der Übersetzung. Sie werden gelöscht, wenn Sie das Konto löschen.
+      Nachweise bleiben erhalten, mit Name, Unterschrift, Ergebnis, Zeitpunkt, Name der unterweisenden Person, Geräteinfo, Sprache der Unterweisung, Sprache des Originaltextes und Prüfwert der Übersetzung. Sie werden gelöscht, wenn Sie das Konto löschen.
     </p>
     <p>
       <strong>Übersetzungen</strong> werden mit der Unterweisung oder dem Konto gelöscht, auch Übersetzungen früherer Textfassungen.
