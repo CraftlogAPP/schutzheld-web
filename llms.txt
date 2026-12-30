@@ -15,7 +15,7 @@ Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Anga
 Unterweisen und unterschreiben lassen läuft in der App. Im Dexware-Dashboard am Computer legst du fest, wer was bis wann braucht, und siehst alle Nachweise — mit demselben Konto.
 
 - Überfällige Unterweisungen: Die Übersicht zeigt, wer welche Unterweisung schon hätte haben müssen, dazu die letzten Nachweise.
-- Zuweisungen: Unterweisung je Mitarbeiter, mit Fälligkeit und Wiederholung: jährlich, halbjährlich oder einmalig.
+- Zuweisungen: Planung fürs Büro: wer welche Unterweisung bis wann macht, jährlich, halbjährlich oder einmalig. Die App selbst rechnet mit einem Jahr.
 - Nachweise: Mit Verständnis-Check, Klarname und Gerät. Gespeicherte Nachweise bleiben unverändert.
 - Excel-Übersicht: Mitarbeiter × Unterweisung: wer bis wann dran ist, dazu alle Nachweise.
 
